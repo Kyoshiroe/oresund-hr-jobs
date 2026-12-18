@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T15:20+00:00",
+ "updated": "2026-12-18T20:48+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-18T15:20+00:00",
+   "updated": "2026-12-18T20:48+00:00",
    "count": 33
   },
   "Jobindex": {
-   "updated": "2026-12-18T15:20+00:00",
-   "count": 21
+   "updated": "2026-12-18T20:48+00:00",
+   "count": 23
   }
  },
  "jobs": [
@@ -216,6 +216,22 @@
     "Labour law"
    ],
    "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1727382",
+   "title": "HR-partner til en styrelse med en central rolle i den grønne dagsorden",
+   "company": "Styrelsen for Grøn Arealomlægning og Vandmiljø",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1727382",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "text": "eller Odense C Har du erfaring med HR-partneropgaver og personalejuridiske problemstillinger, og er du god til at kommunikere?",
+   "terms": "",
+   "kind": "HR partner",
+   "match": 96,
+   "notes": [],
+   "source": "Jobindex"
   },
   {
    "id": "Jobindex-h1725506",
@@ -879,6 +895,24 @@
    "match": 66,
    "notes": [],
    "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1727394",
+   "title": "Ledelseskonsulent til HR, office management og ledelsesunderstøttelse - barselsvikariat",
+   "company": "Børnehjælpsdagen",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1727394",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "text": "Har du lyst til sammen med Børnehjælpsdagens direktør og ledergruppe at skabe de bedste rammer for at dine kolleger lykkes?",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 63,
+   "notes": [
+    "Management team"
+   ],
+   "source": "Jobindex"
   },
   {
    "id": "Platsbanken-31840970",
