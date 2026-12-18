@@ -1,16 +1,35 @@
 {
- "updated": "2026-12-18T08:23+00:00",
+ "updated": "2026-12-18T15:20+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-18T08:23+00:00",
-   "count": 29
+   "updated": "2026-12-18T15:20+00:00",
+   "count": 33
   },
   "Jobindex": {
-   "updated": "2026-12-18T08:23+00:00",
-   "count": 18
+   "updated": "2026-12-18T15:20+00:00",
+   "count": 21
   }
  },
  "jobs": [
+  {
+   "id": "Platsbanken-31874707",
+   "title": "HR-partner till Eslövs kommun med uppdrag mot MERAB",
+   "company": "Eslövs kommun",
+   "place": "Eslöv",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31874707",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-07",
+   "text": "1 plats(er). Vi söker en erfaren HR-partner som får ett särskilt ansvar för vårt nya samarbete med MERAB, vårt kommunägda renhållningsbolag.",
+   "terms": "Full time, Permanent",
+   "kind": "HR partner",
+   "match": 99,
+   "notes": [
+    "Labour law",
+    "Management team"
+   ],
+   "source": "Platsbanken"
+  },
   {
    "id": "Platsbanken-31865595",
    "title": "HR Business Partner",
@@ -199,6 +218,22 @@
    "source": "Platsbanken"
   },
   {
+   "id": "Jobindex-h1725506",
+   "title": "Vil du være chef for HR-partnere og rekruttering i Forsvarets Efterretningstjeneste?",
+   "company": "Forsvarets Efterretningstjeneste",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1725506",
+   "posted": "2026-12-16",
+   "deadline": "",
+   "text": "Vores ambition er at drive forretningsorienteret HR, hvor vi til en hver tid gør os umage med at levere en fleksibel og relevant HR-rådgivning.",
+   "terms": "",
+   "kind": "HR partner",
+   "match": 96,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
    "id": "Jobindex-h1725093",
    "title": "HR-partner til BIOFOS – tæt på driften, og fokus på at udvikle HR",
    "company": "BIOFOS",
@@ -280,6 +315,24 @@
    "match": 94,
    "notes": [
     "International",
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31872356",
+   "title": "Erfaren HR-konsult till fastighets- och gatukontoret",
+   "company": "Malmö kommun",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31872356",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-03",
+   "text": "Ref: 20262737 Har du lång erfarenhet av verksamhetsnära HR-arbete och vill tillsammans med ett härligt HR-gäng ge ett professionellt stöd till våra chefer?",
+   "terms": "Full time, Permanent",
+   "kind": "HR generalist",
+   "match": 92,
+   "notes": [
     "Labour law"
    ],
    "source": "Platsbanken"
@@ -390,22 +443,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1723670",
-   "title": "Grønlandske Børn søger kollega til nyoprettet stilling som økonomi- og HR-medarbejder",
-   "company": "Grønlandske Børn",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1723670",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "text": "Har du bred erfaring med lønadministration, bogføring, HR mv., gode IT-kompetencer og mod på udvikling?",
-   "terms": "",
-   "kind": "HR administration",
-   "match": 86,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Jobindex-h1723537",
    "title": "HR Operations Specialist",
    "company": "Weibel Scientific A/S",
@@ -415,6 +452,22 @@
    "posted": "2026-12-09",
    "deadline": "",
    "text": "Vil du være med til at sikre og drive velfungerende HR-processer og en professionel HR-drift? Som vores nye HR Operations Specialist får du en central rolle i at sikre en effektiv og professionel HR-drift.",
+   "terms": "",
+   "kind": "HR administration",
+   "match": 86,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1723670",
+   "title": "Grønlandske Børn søger kollega til nyoprettet stilling som økonomi- og HR-medarbejder",
+   "company": "Grønlandske Børn",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1723670",
+   "posted": "2026-12-09",
+   "deadline": "",
+   "text": "Har du bred erfaring med lønadministration, bogføring, HR mv., gode IT-kompetencer og mod på udvikling?",
    "terms": "",
    "kind": "HR administration",
    "match": 86,
@@ -544,6 +597,40 @@
     "International"
    ],
    "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1727048",
+   "title": "Talent Acquisition Coordinator",
+   "company": "If Skadeforsikring",
+   "place": "Ballerup",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1727048",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "text": "and hybrid As a Student Assistant in Talent Acquisition, you'll get the opportunity to learn, grow, and make a real impact in one of the Nordic region’s leading insurance companies.",
+   "terms": "",
+   "kind": "Recruitment",
+   "match": 69,
+   "notes": [
+    "Nordic role"
+   ],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1727114",
+   "title": "Erfaren lønkonsulent med interesse for systemer og procesoptimering",
+   "company": "Røde Kors",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1727114",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "text": "Vil du være med til at sikre korrekt løn til mere end 900 medarbejdere og bidrage til udvikling og optimering af vores lønprocesser?",
+   "terms": "",
+   "kind": "Payroll",
+   "match": 68,
+   "notes": [],
+   "source": "Jobindex"
   },
   {
    "id": "Jobindex-h1726591",
@@ -678,6 +765,38 @@
    "source": "Jobindex"
   },
   {
+   "id": "Platsbanken-31873784",
+   "title": "Rekryterare, vikariat, till GSF Rekrytering i Lund",
+   "company": "REGION SKÅNE",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31873784",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-10",
+   "text": "Utvecklas med oss. Vill du arbeta i en roll där du bidrar till att rätt kompetens kommer på rätt plats och därmed gör verklig skillnad för människor? Sök till oss!",
+   "terms": "Full time, 6 months or longer",
+   "kind": "Recruitment",
+   "match": 66,
+   "notes": [],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31871250",
+   "title": "Rekryteringsföretag sökes för chefsrekrytering i Lund",
+   "company": "Agile Resources AB",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31871250",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-17",
+   "text": "En verksamhet inom energisektorn söker en leverantör för en komplett chefsrekrytering. Uppdraget omfattar search, urval, bedömning, tester, referenser, kandidatpresentation och stöd fram till avtal.",
+   "terms": "Full time, Permanent",
+   "kind": "Recruitment",
+   "match": 66,
+   "notes": [],
+   "source": "Platsbanken"
+  },
+  {
    "id": "Platsbanken-31867165",
    "title": "Rekryteringskoordinator",
    "company": "Gigstep AB",
@@ -762,22 +881,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Platsbanken-31782042",
-   "title": "Rekryteringsassistent på deltid till Adecco",
-   "company": "Adecco Sweden Aktiebolag",
-   "place": "Malmö",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31782042",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-20",
-   "text": "Om tjänsten Som rekryteringsassistent kommer du att stötta nationella rekryterare i deras dagliga arbete.",
-   "terms": "",
-   "kind": "Recruitment",
-   "match": 66,
-   "notes": [],
-   "source": "Platsbanken"
-  },
-  {
    "id": "Platsbanken-31840970",
    "title": "HR-strateg bemanningsplanering för krigsorganisation",
    "company": "Lunds kommun",
@@ -793,6 +896,22 @@
    "notes": [
     "Change work"
    ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31871457",
+   "title": "HR-strateg med fokus på aktiva åtgärder",
+   "company": "Lunds kommun",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31871457",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-03",
+   "text": "HR-strateg med fokus på aktiva åtgärder Vill du vara med och utveckla hur en stor arbetsgivare arbetar med lika rättigheter och möjligheter i arbetslivet?",
+   "terms": "Full time, 6 months or longer",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
    "source": "Platsbanken"
   },
   {
