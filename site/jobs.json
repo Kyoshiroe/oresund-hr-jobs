@@ -1,0 +1,657 @@
+{
+ "updated": "2026-12-18T07:42+00:00",
+ "sources": {
+  "Platsbanken": {
+   "updated": "2026-12-18T07:42+00:00",
+   "count": 30
+  },
+  "Jobindex": {
+   "updated": "2026-12-18T07:42+00:00",
+   "count": 7
+  }
+ },
+ "jobs": [
+  {
+   "id": "Platsbanken-31865595",
+   "title": "HR Business Partner",
+   "company": "Hitachi Energy Sweden AB",
+   "place": "Landskrona",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31865595",
+   "posted": "2026-12-17",
+   "deadline": "2027-06-14",
+   "text": "The Opportunity Hitachi Energy’s Cooling Systems factory in Landskrona is a key part of our business, specializing in the development and manufacturing of advanced cooling solutions for customers worldwide.",
+   "terms": "Full time, Permanent",
+   "kind": "HR partner",
+   "match": 99,
+   "notes": [
+    "International",
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31860772",
+   "title": "Senior HR Partner",
+   "company": "JobBusters Aktiebolag",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31860772",
+   "posted": "2026-12-16",
+   "deadline": "2027-06-14",
+   "text": "Din nya roll Till vår kund i Lund söker vi nu en erfaren och driven Senior HR-partner som vill ta sig an ett spännande uppdrag med fokus på att bygga upp och etablera en välfungerande HR-funktion från grunden.",
+   "terms": "",
+   "kind": "HR partner",
+   "match": 99,
+   "notes": [
+    "Labour law",
+    "Onboarding",
+    "Logistics"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31853138",
+   "title": "HR-partner - inriktning strategisk kompetensförsörjning",
+   "company": "Lunds kommun",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31853138",
+   "posted": "2026-12-15",
+   "deadline": "2027-01-10",
+   "text": "Vill du arbeta nära verksamheten och göra skillnad för framtidens skola? Barn- och skolförvaltningen i Lund står inför flera spännande år.",
+   "terms": "Full time, Permanent",
+   "kind": "HR partner",
+   "match": 99,
+   "notes": [
+    "Labour law",
+    "Change work",
+    "Management team"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31853030",
+   "title": "HR-partner till Medicinska institutionskansliet i Malmö",
+   "company": "Lunds Universitet",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31853030",
+   "posted": "2026-12-15",
+   "deadline": "2027-01-03",
+   "text": "Lunds universitet grundades 1666 och rankas återkommande som ett av världens främsta lärosäten. Här finns omkring 46 000 studenter och 8 500 medarbetare i Lund, Helsingborg och Malmö.",
+   "terms": "Full time, 6 months or longer",
+   "kind": "HR partner",
+   "match": 99,
+   "notes": [
+    "International",
+    "Labour law",
+    "Change work"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31677811",
+   "title": "HR Business Partner",
+   "company": "ASSA ABLOY AB",
+   "place": "Landskrona",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31677811",
+   "posted": "2026-11-03",
+   "deadline": "2026-12-31",
+   "text": "Would you like to make a real impact in an international business environment? We're looking for an HR Business Partner to join our team in Landskrona.",
+   "terms": "Full time, Permanent",
+   "kind": "HR partner",
+   "match": 99,
+   "notes": [
+    "International",
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31865761",
+   "title": "HR-partner, Medicinsk service, Lund",
+   "company": "REGION SKÅNE",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31865761",
+   "posted": "2026-12-17",
+   "deadline": "2027-01-06",
+   "text": "Utvecklas med oss. Vill du arbeta brett med HR-frågor i en självständig och konsultativ roll där du får möjlighet att både bidra och utvecklas? Då kan det här vara jobbet för dig!",
+   "terms": "Full time, Permanent",
+   "kind": "HR partner",
+   "match": 98,
+   "notes": [
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31865514",
+   "title": "Senior HR-partner",
+   "company": "Agile Resources AB",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31865514",
+   "posted": "2026-12-17",
+   "deadline": "2027-01-16",
+   "text": "Vi söker en senior HR-partner som vill bygga upp en hållbar HR-funktion och ge kvalificerat stöd till chefer i en organisation i offentlig sektor.",
+   "terms": "Full time, Permanent",
+   "kind": "HR partner",
+   "match": 98,
+   "notes": [
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1726568",
+   "title": "HR-partner med fokus på rekruttering, ansættelse og personalejura",
+   "company": "Erhvervsakademi København",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1726568",
+   "posted": "2026-12-17",
+   "deadline": "",
+   "text": "HR-partner med fokus på rekruttering, ansættelse og personalejura København K Vil du være den faglige sparringspartner, som hjælper ledere sikkert gennem rekrutterings- og ansættelsesprocesser?",
+   "terms": "",
+   "kind": "HR partner",
+   "match": 98,
+   "notes": [
+    "Labour law"
+   ],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Platsbanken-31860742",
+   "title": "HR partner till Eslövs kommun",
+   "company": "Eslövs kommun",
+   "place": "Eslöv",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31860742",
+   "posted": "2026-12-16",
+   "deadline": "2027-01-07",
+   "text": "1 plats(er). Vill du arbeta nära chefer och vara ett kvalificerat stöd i både vardagliga och mer komplexa HR-frågor?",
+   "terms": "Full time, Permanent",
+   "kind": "HR partner",
+   "match": 98,
+   "notes": [
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31843431",
+   "title": "HR-partner till Svenska kyrkan Malmö",
+   "company": "Malmö Pastorat",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31843431",
+   "posted": "2026-12-11",
+   "deadline": "2027-01-10",
+   "text": "Vi söker nu en engagerad och utvecklingsinriktad HR-specialist som vill bidra till att stärka organisationen med kvalificerat HR-stöd till chefer och medarbetare.",
+   "terms": "Full time, 6 months or longer",
+   "kind": "HR partner",
+   "match": 98,
+   "notes": [
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1725093",
+   "title": "HR-partner til BIOFOS – tæt på driften, og fokus på at udvikle HR",
+   "company": "BIOFOS",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1725093",
+   "posted": "2026-12-15",
+   "deadline": "",
+   "text": "HR-partner til BIOFOS – tæt på driften, og fokus på at udvikle HR København K Vil du rådgive ledere i hverdagen og tage ansvar for at gøre vores HR-praksis bedre?",
+   "terms": "",
+   "kind": "HR partner",
+   "match": 96,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Platsbanken-31787350",
+   "title": "Lön & HR Specialist",
+   "company": "Nordic Sugar AB",
+   "place": "Eslöv",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31787350",
+   "posted": "2026-11-27",
+   "deadline": "2027-01-03",
+   "text": "Vill du kombinera din erfarenhet inom lön med ett bredare HR-arbete och samtidigt få möjlighet att utveckla både processer och arbetssätt?",
+   "terms": "Full time, Permanent",
+   "kind": "HR generalist",
+   "match": 95,
+   "notes": [
+    "Nordic role",
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1724549",
+   "title": "HR-chef",
+   "company": "Rudersdal Kommune",
+   "place": "Holte",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1724549",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "text": "HR-chef Holte og mulighed for hjemmearbejde Vil du være med til at skabe én enkel og sammenhængende indgang til HR, løn og personale, så kommunens ledere og medarbejdere altid ved, hvor de kan få hjælp?",
+   "terms": "",
+   "kind": "HR leadership",
+   "match": 94,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1722962",
+   "title": "Energisk HR-chef til Jespers Torvekøkken",
+   "company": "Jespers Torvekøkken ApS",
+   "place": "Søborg",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1722962",
+   "posted": "2026-12-08",
+   "deadline": "",
+   "text": "Energisk HR-chef til Jespers Torvekøkken Søborg Har du modet til at bygge vores HR-funktion op fra bunden?",
+   "terms": "",
+   "kind": "HR leadership",
+   "match": 94,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Platsbanken-31742110",
+   "title": "HR-specialist arbetsvillkor till Skånes universitetssjukhus",
+   "company": "REGION SKÅNE",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31742110",
+   "posted": "2026-11-17",
+   "deadline": "2027-01-07",
+   "text": "Gör skillnad. Varje dag. Vill du vara en av de personer som formar hur arbetsrätten tillämpas i en av Sveriges största och mest komplexa verksamheter?",
+   "terms": "Full time, Permanent",
+   "kind": "HR generalist",
+   "match": 94,
+   "notes": [
+    "International",
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31862069",
+   "title": "Senior HR-konsult till kund i Lund!",
+   "company": "Sway Sourcing Sweden Aktiebolag",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31862069",
+   "posted": "2026-12-16",
+   "deadline": "2027-06-14",
+   "text": "Vill du göra verklig skillnad genom att skapa struktur, trygghet och långsiktigt hållbara HR-processer?",
+   "terms": "Full time, 11 dagar – upp till 3 månader",
+   "kind": "HR generalist",
+   "match": 92,
+   "notes": [
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31706281",
+   "title": "HR Coordinator",
+   "company": "Najell AB",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31706281",
+   "posted": "2026-11-09",
+   "deadline": "2027-05-08",
+   "text": "Ready to make an impact at one of Sweden's fastest-growing companies? At Najell, we empower the next generation of parents to live freely and do parenthood on their own terms.",
+   "terms": "Full time, Permanent",
+   "kind": "HR administration",
+   "match": 91,
+   "notes": [
+    "Nordic role",
+    "Labour law",
+    "Onboarding"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31867198",
+   "title": "HR-administratör vid Förvaltningsrätten i Malmö",
+   "company": "Sveriges Domstolar",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31867198",
+   "posted": "2026-12-17",
+   "deadline": "2027-01-07",
+   "text": "Varje dag avgörs hundratals mål och ärenden i domstolarna runt om i Sverige. Vår organisation består av medarbetare med olika kompetenser, där var och en är betydelsefull i att upprätthålla rättssäkerhet och…",
+   "terms": "Full time, Permanent",
+   "kind": "HR administration",
+   "match": 89,
+   "notes": [
+    "Labour law",
+    "Onboarding"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31855932",
+   "title": "Arbetsrättsjurist/HR‑specialist med arbetsrättslig profil till Sektionen HR",
+   "company": "Lunds Universitet",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31855932",
+   "posted": "2026-12-15",
+   "deadline": "2027-01-08",
+   "text": "Lunds universitet grundades 1666 och rankas återkommande som ett av världens främsta lärosäten. Här finns omkring 46 000 studenter och 8 500 medarbetare i Lund, Helsingborg och Malmö.",
+   "terms": "Full time, Permanent",
+   "kind": "Labour law",
+   "match": 87,
+   "notes": [
+    "Labour law",
+    "Management team"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31830911",
+   "title": "HR-administratör med inriktning support",
+   "company": "Malmö kommun",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31830911",
+   "posted": "2026-12-09",
+   "deadline": "2027-01-10",
+   "text": "Ref: 20262677 Arbetsuppgifter Vill du göra skillnad i vardagen för tusentals medarbetare och chefer? Nu söker vi en HR-administratör till vår HR-support, där du blir en viktig del av vår verksamhet.",
+   "terms": "Full time, Permanent",
+   "kind": "HR administration",
+   "match": 86,
+   "notes": [],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1722942",
+   "title": "Erfaren procesadvokat til DI Arbejdsmarked & Personalejuras Retssagsenhed",
+   "company": "DI Dansk Industri",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1722942",
+   "posted": "2026-12-08",
+   "deadline": "",
+   "text": "Erfaren procesadvokat til DI Arbejdsmarked & Personalejuras Retssagsenhed København V Vil du være med til at præge retstilstanden på det ansættelsesretlige område?",
+   "terms": "",
+   "kind": "Labour law",
+   "match": 86,
+   "notes": [
+    "Labour law"
+   ],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1723862",
+   "title": "Personalejurist til HR i Digitaliseringsstyrelsen",
+   "company": "Økonomistyrelsen",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1723862",
+   "posted": "2026-12-10",
+   "deadline": "",
+   "text": "Personalejurist til HR i Digitaliseringsstyrelsen København K Ønsker du at få en bred palet af personalejuridiske opgaver og yde rådgivning til en stor ledelsesgruppe?",
+   "terms": "",
+   "kind": "Labour law",
+   "match": 84,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Platsbanken-31840017",
+   "title": "Löneadministratör till Orkla Foods Sverige HQ i Malmö",
+   "company": "Orkla Foods Sverige AB",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31840017",
+   "posted": "2026-12-11",
+   "deadline": "2027-01-10",
+   "text": "Företagsbeskrivning Orkla Foods Sverige tillagar mat och dryck i Sverige med kärlek och omtanke om människor, hav och land.",
+   "terms": "Full time, Permanent",
+   "kind": "Payroll",
+   "match": 73,
+   "notes": [
+    "Nordic role",
+    "International"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31786581",
+   "title": "Rewards & HR Tech Specialist",
+   "company": "Thule Sweden AB",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31786581",
+   "posted": "2026-11-27",
+   "deadline": "2026-12-20",
+   "text": "Bring your life At Thule, we create products that help people bring the things they love along for the journey.",
+   "terms": "Full time, Permanent",
+   "kind": "Payroll",
+   "match": 72,
+   "notes": [
+    "International",
+    "Logistics"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31811621",
+   "title": "Payroll Specialist",
+   "company": "GPI Flexibles AB",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31811621",
+   "posted": "2026-12-03",
+   "deadline": "2027-01-01",
+   "text": "Vill du vara med och utveckla vår lönefunktion i en dynamisk och flexibel organisation? Vårt fantastiska team består av tre medarbetare som är en del av HR Service avdelningen.",
+   "terms": "Full time, Permanent",
+   "kind": "Payroll",
+   "match": 70,
+   "notes": [
+    "International"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31806900",
+   "title": "Rekryteringsspecialist till verksamhetsnära HR Malmö, Vikariat",
+   "company": "Kriminalvården",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31806900",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-23",
+   "text": "Om Kriminalvården Kriminalvården växer – vi bygger nytt, bygger om och bygger till och söker nu fler medarbetare. Vårt viktigaste mål är att minska återfall i brott – att bryta den onda cirkeln.",
+   "terms": "Full time, 6 months or longer",
+   "kind": "Recruitment",
+   "match": 68,
+   "notes": [
+    "Logistics"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31803117",
+   "title": "Rekryteringskoordinator",
+   "company": "Lunds Universitet",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31803117",
+   "posted": "2026-12-02",
+   "deadline": "2027-01-07",
+   "text": "Lunds universitet grundades 1666 och rankas återkommande som ett av världens främsta lärosäten. Här finns omkring 46 000 studenter och 8 500 medarbetare i Lund, Helsingborg och Malmö.",
+   "terms": "Full time, Permanent",
+   "kind": "Recruitment",
+   "match": 68,
+   "notes": [
+    "International"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31770955",
+   "title": "Lönekonsult till uppdrag i Malmö",
+   "company": "KFX HR-partner Skandinavien AB",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31770955",
+   "posted": "2026-11-24",
+   "deadline": "2027-05-23",
+   "text": "Om tjänsten Vill du arbeta i en roll där du får bidra till struktur, kvalitet och trygg lönehantering?",
+   "terms": "Full time, 3 to 6 months",
+   "kind": "Payroll",
+   "match": 68,
+   "notes": [],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31867165",
+   "title": "Rekryteringskoordinator",
+   "company": "Gigstep AB",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31867165",
+   "posted": "2026-12-17",
+   "deadline": "2027-06-15",
+   "text": "Vi söker nu en rekryteringskoordinator till ett konsultuppdrag hos en av våra kunder i Lund. Uppdraget är på 6 månader med möjligheter till förlängning.",
+   "terms": "Full time, 6 months or longer",
+   "kind": "Recruitment",
+   "match": 66,
+   "notes": [],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31840777",
+   "title": "Enhetschef för enhet inom verksamhetsnära HR-stöd",
+   "company": "Malmö Universitet",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31840777",
+   "posted": "2026-12-11",
+   "deadline": "2027-01-08",
+   "text": "Malmö universitet är ett nyskapande, urbant och internationellt lärosäte som tack vare engagerade och erfarna medarbetare bidrar till samhällsutveckling.",
+   "terms": "Full time, Permanent",
+   "kind": "Other HR",
+   "match": 66,
+   "notes": [
+    "International",
+    "Change work",
+    "Management team"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31821609",
+   "title": "Produktionsadministratör | Lernia Bemanning & Rekrytering| Landskrona",
+   "company": "Lernia Bemanning AB",
+   "place": "Landskrona",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31821609",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-18",
+   "text": "Vill du ha en varierad roll där du får arbeta nära produktionen och vara ett viktigt administrativt stöd till verksamheten?",
+   "terms": "",
+   "kind": "Recruitment",
+   "match": 66,
+   "notes": [],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31798602",
+   "title": "Rekryterare",
+   "company": "Snabb Jobb Sverige AB",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31798602",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-31",
+   "text": "Vi söker en engagerad rekryterare/jobbmatchare – är det dig vi letar efter? Är du en kommunikativ och driven person som tycker om att arbeta med människor och skapa möjligheter?",
+   "terms": "Part time, 6 månader – upp till 12 månader",
+   "kind": "Recruitment",
+   "match": 66,
+   "notes": [],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31786860",
+   "title": "Rekryterings- och varumärkesansvarig till Reunify Group",
+   "company": "Tillmobil i Norden AB",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31786860",
+   "posted": "2026-11-27",
+   "deadline": "2027-05-26",
+   "text": "Vill du vara ansiktet utåt för en av de mest spännande koncernerna inom svensk telekom – med Malmö FF, Malmö Redhawks och Frölunda som en del av vardagen och ett partnerskap med Childhood som betyder mycket…",
+   "terms": "Full time, Permanent",
+   "kind": "Recruitment",
+   "match": 66,
+   "notes": [],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31782042",
+   "title": "Rekryteringsassistent på deltid till Adecco",
+   "company": "Adecco Sweden Aktiebolag",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31782042",
+   "posted": "2026-11-26",
+   "deadline": "2026-12-20",
+   "text": "Om tjänsten Som rekryteringsassistent kommer du att stötta nationella rekryterare i deras dagliga arbete.",
+   "terms": "",
+   "kind": "Recruitment",
+   "match": 66,
+   "notes": [],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31840970",
+   "title": "HR-strateg bemanningsplanering för krigsorganisation",
+   "company": "Lunds kommun",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31840970",
+   "posted": "2026-12-11",
+   "deadline": "2027-01-01",
+   "text": "Är du nyfiken på ett strategiskt HR-uppdrag och vill vara med och utveckla hur vi arbetar med bemanningsplanering för vår krigsorganisation?",
+   "terms": "Full time, 6 months or longer",
+   "kind": "Other HR",
+   "match": 63,
+   "notes": [
+    "Change work"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1724409",
+   "title": "Strategisk generalist med en skarp pen til HR-kontor",
+   "company": "Udviklings- og Forenklingsstyrelsen",
+   "place": "Frederiksberg",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1724409",
+   "posted": "2026-12-11",
+   "deadline": "",
+   "text": "Strategisk generalist med en skarp pen til HR-kontor Frederiksberg Vil du være med, når vi i HR sikrer rammerne om en velfungerende organisation, direktionsbetjening, lederunderstøttelse og høj trivsel?",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
+   "source": "Jobindex"
+  }
+ ]
+}
