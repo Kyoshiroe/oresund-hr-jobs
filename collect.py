@@ -38,7 +38,7 @@ ROLES = [
     ("Recruitment", 66, r"recruit|rekrutter|rekryter|talent acquisition"),
     ("Other HR", 62, r"\bhr\b|human resources?|\bhrm\b|\bhris\b|personalafdeling|personaleafdeling"),
 ]
-NOT_WANTED = re.compile(r"studie|student|studerende|praktik|intern(ship)?\b|\btrainee|graduate|\belev\b|elevplads|lærling|ph\.?d|postdoc|working student|"
+NOT_WANTED = re.compile(r"studie|student|studerende|praktik|intern(ship)?\b|\btrainee|graduate|elev\b|kontorelev|IT solution|elevplads|lærling|ph\.?d|postdoc|working student|"
                         r"exjobb|examensarb|sommarjobb|sommerjob|volunteer|frivillig|developer|udvikler(?!.*hr)|utvecklare|engineer|ingeniør|ingenjör|sales|sælger|säljare|"
                         r"nurse|sygeplejerske|sjuksköterska|socialrådgiver|lærer\b|lärare|software|data scientist|key account|advokat|produktion", re.I)
 EXTRAS = [  # words in the ad that raise the match, with the note shown on the page
