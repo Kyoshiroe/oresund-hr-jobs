@@ -141,8 +141,18 @@ def squash(text):
 def jobindex():
     found, seen = {}, 0
     town = re.compile(r"(?<!\w)(" + "|".join(map(re.escape, COPENHAGEN)) + r")(?!\w)")
-    for words in DK_SEARCH:
-        for f in items(get("https://www.jobindex.dk/jobsoegning.rss?" + urlencode({"q": words}), "application/rss+xml")):  # all of Denmark
+    # Jobindex answers slowly: stop after four minutes, and start at another title each time so that all get their turn
+    began, turn = time.monotonic(), NOW.timetuple().tm_yday * 12 + NOW.hour // 2
+    start = turn * 11 % len(DK_SEARCH)
+    for words in DK_SEARCH[start:] + DK_SEARCH[:start]:
+        if time.monotonic() - began > 240:
+            break
+        try:
+            ads = list(items(get("https://www.jobindex.dk/jobsoegning.rss?" + urlencode({"q": words}), "application/rss+xml")))  # all of Denmark
+        except (OSError, ET.ParseError) as e:
+            print(f"   {words}: no answer ({e})")
+            ads = []
+        for f in ads:
             seen += 1
             link = re.sub("^http:", "https:", f.get("link", "").strip())
             headline, text = plain(f.get("title")), plain(f.get("description"))
@@ -159,6 +169,8 @@ def jobindex():
                 found[key] = job("Jobindex", key, title.strip(), company, place, "Copenhagen", link, f["day"], "", text, "")
         time.sleep(1.5)
     print(f"Jobindex: {seen} ads read")
+    if not seen:
+        raise OSError("no answer")
     return found
 
 
