@@ -25,8 +25,8 @@ button{cursor:pointer;font-weight:600}select{padding-right:8px}option{background
 #tabs{display:flex;background:var(--fill);border-radius:10px;padding:3px}
 #tabs button{border:0;background:none;border-radius:8px;min-height:40px;padding:6px 16px}
 #tabs button[aria-pressed=true]{background:var(--blue);color:var(--on)}
-#find{flex:1 1 200px}
-@media(max-width:700px){#bar{top:-112px}#tabs{flex:1 1 100%;order:1}#tabs button{flex:1}#find{flex:1 1 100%}#bar select{flex:1 1 28%;padding-inline:8px 2px}}
+#find{flex:1 1 150px}#area,#kind{width:165px}
+@media(max-width:700px){#bar{top:-112px}#tabs{flex:1 1 100%;order:1}#tabs button{flex:1}#find{flex:1 1 100%}#bar #area,#bar #kind,#bar #sort{flex:1 1 28%;width:auto;padding-inline:8px 2px}}
 #count{padding-block:20px 4px;color:var(--soft);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;min-height:68px}
 #count button{margin-left:auto;font-size:15px}
 .j{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding-block:22px;border-top:1px solid var(--rule)}
@@ -45,11 +45,11 @@ button{cursor:pointer;font-weight:600}select{padding-right:8px}option{background
 #toast button{background:none;border:0;text-decoration:underline}
 footer{border-top:1px solid var(--rule);margin-top:24px;padding-block:24px 48px;color:var(--soft);font-size:15px}footer p+p{margin-top:8px}
 </style></head><body>
-<header id="top"><div class="w"><h1>HR jobs around Copenhagen and Malmö</h1><p>Roles in Greater Copenhagen, and in Sweden within about 30 minutes of Malmö. Best matches come first.</p><p id="when" role="status">Loading jobs</p></div></header>
+<header id="top"><div class="w"><h1>HR jobs across the Øresund region</h1><p>Greater Copenhagen, plus Swedish towns within about 30 minutes of Malmö, such as Lund, Landskrona and Trelleborg. Best matches come first.</p><p id="when" role="status">Loading jobs</p></div></header>
 <div id="bar"><div class="w">
 <div id="tabs" role="group" aria-label="Lists"><button id="tab-all" aria-pressed="true">All jobs</button><button id="tab-saved" aria-pressed="false">Saved</button></div>
 <input id="find" type="search" placeholder="Search jobs" aria-label="Search title or company">
-<select id="area" aria-label="Area"><option value="">All areas</option><option>Copenhagen</option><option>Malmö area</option></select>
+<select id="area" aria-label="Area"><option value="">All areas</option></select>
 <select id="kind" aria-label="Type of job"><option value="">All types</option></select>
 <select id="sort" aria-label="Sort"><option value="match">Best match</option><option value="new">Newest</option><option value="end">Deadline</option></select>
 </div></div>
@@ -76,7 +76,7 @@ function draw(){
   const ids=Object.keys(saved),all=tab==='all'?[...live.values()]:ids.map(i=>live.get(i)||saved[i].job).filter(Boolean);
   $('tab-saved').textContent=`Saved (${ids.length})`;
   for(const t of['all','saved'])$('tab-'+t).setAttribute('aria-pressed',t===tab);
-  const list=all.filter(j=>(!area||j.area===area)&&(!kind||j.kind===kind)&&(!q||[j.title,j.company,j.place,j.kind].join(' ').toLowerCase().includes(q)));
+  const list=all.filter(j=>(!area||j.area===area||'town:'+j.place===area)&&(!kind||j.kind===kind)&&(!q||[j.title,j.company,j.place,j.kind].join(' ').toLowerCase().includes(q)));
   list.sort(by==='new'?(a,b)=>b.posted.localeCompare(a.posted)||b.match-a.match:by==='end'?(a,b)=>(a.deadline||'9').localeCompare(b.deadline||'9'):(a,b)=>b.match-a.match||b.posted.localeCompare(a.posted));
   $('list').innerHTML=list.map(j=>row(j,data&&!live.has(j.id))).join('');
   const filtered=!!(q||area||kind);$('clear').hidden=!filtered;
@@ -84,6 +84,12 @@ function draw(){
   $('none').hidden=list.length>0||tab==='all'&&!data&&!trouble;
   const[h,p]=all.length?['No jobs match these filters','Clear the filters or try another search.']:tab==='saved'?['No saved jobs yet','Press Save on a job you like and it will be waiting here.']:['The jobs could not be loaded','Check your connection and open the page again.'];
   $('none').children[0].textContent=h;$('none').children[1].textContent=p;
+}
+function areas(){
+  const now=$('area').value||view.area||'',group=(area,label,all)=>{const n={};for(const j of data.jobs)if(j.area===area)n[j.place]=(n[j.place]||0)+1;const t=Object.keys(n).sort((a,b)=>a.localeCompare(b,'sv'));
+    return`<optgroup label="${label}"><option value="${area}">${all}</option>${t.map(p=>`<option value="town:${esc(p)}">${esc(p)} (${n[p]})</option>`).join('')}</optgroup>`};
+  $('area').innerHTML='<option value="">All areas</option>'+group('Copenhagen','Denmark','Copenhagen area')+group('Malmö area','Sweden, within 30 min of Malmö','Swedish towns');
+  $('area').value=now;if($('area').selectedIndex<0)$('area').value='';
 }
 function status(){
   const t=[];
@@ -100,21 +106,21 @@ $('list').addEventListener('click',e=>{
   if(tab==='saved')draw();
   else{b.setAttribute('aria-pressed',!was);b.lastElementChild.textContent=was?'Save':'Saved';$('tab-saved').textContent=`Saved (${Object.keys(saved).length})`}
 });
-const keep=()=>{try{localStorage.setItem(VIEW,JSON.stringify({area:$('area').value,kind:$('kind').value,sort:$('sort').value}))}catch{}};
+const keep=()=>{view.area=$('area').value;try{localStorage.setItem(VIEW,JSON.stringify({area:$('area').value,kind:$('kind').value,sort:$('sort').value}))}catch{}};
 // Each tab remembers how far down the person had scrolled
 const spot={all:0,saved:0};
 const show=t=>{if(t===tab)return;spot[tab]=scrollY;tab=t;draw();scrollTo(0,spot[t])};
 $('tab-all').onclick=()=>show('all');$('tab-saved').onclick=()=>show('saved');
 $('find').oninput=draw;for(const i of['area','kind','sort'])$(i).onchange=()=>{keep();draw()};
-$('clear').onclick=()=>{$('find').value='';$('area').value='';$('kind').value='';keep();draw()};
+$('clear').onclick=()=>{view.area='';$('find').value='';$('area').value='';$('kind').value='';keep();draw()};
 addEventListener('storage',e=>{if(e.key===KEY){saved=read();draw()}});
 let view={};try{view=JSON.parse(localStorage.getItem(VIEW))||{}}catch{}
-$('area').value=view.area||'';$('sort').value=view.sort||'match';
+$('sort').value=view.sort||'match';
 async function load(){
   try{
     const r=await fetch('jobs.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error(r.status);
     const n=await r.json(),first=!data,changed=first||n.updated!==data.updated;data=n;trouble='';
-    if(changed){
+    if(changed){areas();
       const now=first?view.kind||'':$('kind').value,kinds=[...new Set(n.jobs.map(j=>j.kind))].sort();
       $('kind').innerHTML='<option value="">All types</option>'+kinds.map(k=>`<option>${esc(k)}</option>`).join('');$('kind').value=kinds.includes(now)?now:'';
       $('src').textContent=Object.keys(n.sources).map(s=>(s==='Platsbanken'?'Platsbanken (Arbetsförmedlingen)':s)).join(', ');draw();
