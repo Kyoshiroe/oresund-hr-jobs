@@ -54,7 +54,7 @@ footer{border-top:1px solid var(--rule);margin-top:24px;padding-block:24px 48px;
 <select id="sort" aria-label="Sort"><option value="match">Best match</option><option value="new">Newest</option><option value="end">Deadline</option></select>
 </div></div>
 <main class="w"><div id="count"><span id="n" role="status"></span><button id="clear" hidden>Clear filters</button></div><div id="list"></div><div id="none" hidden><h2></h2><p></p></div></main>
-<footer class="w"><p>Saved jobs are kept in this browser, separately for each person and device. Clearing the browser's data removes them.</p><p>The list is made automatically from the job title and ad text, so check the full ad. Jobs come from <span id="src">public job feeds</span>. This page never applies for a job.</p></footer>
+<footer class="w"><p>Saved jobs are kept in this browser, separately for each person and device. Clearing the browser's data removes them.</p><p>More to search yourself: <a href="https://jobbank.dk/job/?key=hr&amp;amt=2" target="_blank" rel="noopener">Akademikernes Jobbank, Copenhagen</a> and <a href="https://www.jobindex.dk/jobsoegning/storkoebenhavn?q=hr" target="_blank" rel="noopener">Jobindex, Copenhagen</a>.</p><p>The list is made automatically from the job title and ad text, so check the full ad. Jobs come from <span id="src">public job feeds</span>. This page never applies for a job.</p></footer>
 <div id="toast" role="status" hidden><span></span><button>Undo</button></div>
 <script>
 {
@@ -117,7 +117,7 @@ async function load(){
     if(changed){
       const now=first?view.kind||'':$('kind').value,kinds=[...new Set(n.jobs.map(j=>j.kind))].sort();
       $('kind').innerHTML='<option value="">All types</option>'+kinds.map(k=>`<option>${esc(k)}</option>`).join('');$('kind').value=kinds.includes(now)?now:'';
-      $('src').textContent=Object.keys(n.sources).map(s=>({Platsbanken:'Platsbanken (Arbetsförmedlingen)',Jobbank:'Akademikernes Jobbank'}[s]||s)).join(', ');draw();
+      $('src').textContent=Object.keys(n.sources).map(s=>(s==='Platsbanken'?'Platsbanken (Arbetsförmedlingen)':s)).join(', ');draw();
     }
   }catch(e){console.error(e);trouble=data?'Could not check for newer jobs just now.':'The jobs could not be loaded.';if(!data)draw()}
   status();
