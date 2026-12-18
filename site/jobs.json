@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T07:42+00:00",
+ "updated": "2026-12-18T07:49+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-18T07:42+00:00",
-   "count": 30
+   "updated": "2026-12-18T07:49+00:00",
+   "count": 29
   },
   "Jobindex": {
    "updated": "2026-12-18T07:42+00:00",
@@ -45,8 +45,7 @@
    "match": 99,
    "notes": [
     "Labour law",
-    "Onboarding",
-    "Logistics"
+    "Onboarding"
    ],
    "source": "Platsbanken"
   },
@@ -295,7 +294,7 @@
    "posted": "2026-12-16",
    "deadline": "2027-06-14",
    "text": "Vill du göra verklig skillnad genom att skapa struktur, trygghet och långsiktigt hållbara HR-processer?",
-   "terms": "Full time, 11 dagar – upp till 3 månader",
+   "terms": "Full time, Up to 3 months",
    "kind": "HR generalist",
    "match": 92,
    "notes": [
@@ -339,25 +338,6 @@
    "notes": [
     "Labour law",
     "Onboarding"
-   ],
-   "source": "Platsbanken"
-  },
-  {
-   "id": "Platsbanken-31855932",
-   "title": "Arbetsrättsjurist/HR‑specialist med arbetsrättslig profil till Sektionen HR",
-   "company": "Lunds Universitet",
-   "place": "Lund",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31855932",
-   "posted": "2026-12-15",
-   "deadline": "2027-01-08",
-   "text": "Lunds universitet grundades 1666 och rankas återkommande som ett av världens främsta lärosäten. Här finns omkring 46 000 studenter och 8 500 medarbetare i Lund, Helsingborg och Malmö.",
-   "terms": "Full time, Permanent",
-   "kind": "Labour law",
-   "match": 87,
-   "notes": [
-    "Labour law",
-    "Management team"
    ],
    "source": "Platsbanken"
   },
@@ -412,6 +392,25 @@
    "source": "Jobindex"
   },
   {
+   "id": "Platsbanken-31855932",
+   "title": "Arbetsrättsjurist/HR‑specialist med arbetsrättslig profil till Sektionen HR",
+   "company": "Lunds Universitet",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31855932",
+   "posted": "2026-12-15",
+   "deadline": "2027-01-08",
+   "text": "Lunds universitet grundades 1666 och rankas återkommande som ett av världens främsta lärosäten. Här finns omkring 46 000 studenter och 8 500 medarbetare i Lund, Helsingborg och Malmö.",
+   "terms": "Full time, Permanent",
+   "kind": "Labour law",
+   "match": 81,
+   "notes": [
+    "Labour law",
+    "Management team"
+   ],
+   "source": "Platsbanken"
+  },
+  {
    "id": "Platsbanken-31840017",
    "title": "Löneadministratör till Orkla Foods Sverige HQ i Malmö",
    "company": "Orkla Foods Sverige AB",
@@ -427,25 +426,6 @@
    "notes": [
     "Nordic role",
     "International"
-   ],
-   "source": "Platsbanken"
-  },
-  {
-   "id": "Platsbanken-31786581",
-   "title": "Rewards & HR Tech Specialist",
-   "company": "Thule Sweden AB",
-   "place": "Malmö",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31786581",
-   "posted": "2026-11-27",
-   "deadline": "2026-12-20",
-   "text": "Bring your life At Thule, we create products that help people bring the things they love along for the journey.",
-   "terms": "Full time, Permanent",
-   "kind": "Payroll",
-   "match": 72,
-   "notes": [
-    "International",
-    "Logistics"
    ],
    "source": "Platsbanken"
   },
@@ -468,20 +448,20 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Platsbanken-31806900",
-   "title": "Rekryteringsspecialist till verksamhetsnära HR Malmö, Vikariat",
-   "company": "Kriminalvården",
+   "id": "Platsbanken-31786581",
+   "title": "Rewards & HR Tech Specialist",
+   "company": "Thule Sweden AB",
    "place": "Malmö",
    "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31806900",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-23",
-   "text": "Om Kriminalvården Kriminalvården växer – vi bygger nytt, bygger om och bygger till och söker nu fler medarbetare. Vårt viktigaste mål är att minska återfall i brott – att bryta den onda cirkeln.",
-   "terms": "Full time, 6 months or longer",
-   "kind": "Recruitment",
-   "match": 68,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31786581",
+   "posted": "2026-11-27",
+   "deadline": "2026-12-20",
+   "text": "Bring your life At Thule, we create products that help people bring the things they love along for the journey.",
+   "terms": "Full time, Permanent",
+   "kind": "Payroll",
+   "match": 70,
    "notes": [
-    "Logistics"
+    "International"
    ],
    "source": "Platsbanken"
   },
@@ -556,16 +536,16 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Platsbanken-31821609",
-   "title": "Produktionsadministratör | Lernia Bemanning & Rekrytering| Landskrona",
-   "company": "Lernia Bemanning AB",
-   "place": "Landskrona",
+   "id": "Platsbanken-31806900",
+   "title": "Rekryteringsspecialist till verksamhetsnära HR Malmö, Vikariat",
+   "company": "Kriminalvården",
+   "place": "Malmö",
    "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31821609",
-   "posted": "2026-12-07",
-   "deadline": "2026-12-18",
-   "text": "Vill du ha en varierad roll där du får arbeta nära produktionen och vara ett viktigt administrativt stöd till verksamheten?",
-   "terms": "",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31806900",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-23",
+   "text": "Om Kriminalvården Kriminalvården växer – vi bygger nytt, bygger om och bygger till och söker nu fler medarbetare. Vårt viktigaste mål är att minska återfall i brott – att bryta den onda cirkeln.",
+   "terms": "Full time, 6 months or longer",
    "kind": "Recruitment",
    "match": 66,
    "notes": [],
@@ -581,7 +561,7 @@
    "posted": "2026-12-01",
    "deadline": "2026-12-31",
    "text": "Vi söker en engagerad rekryterare/jobbmatchare – är det dig vi letar efter? Är du en kommunikativ och driven person som tycker om att arbeta med människor och skapa möjligheter?",
-   "terms": "Part time, 6 månader – upp till 12 månader",
+   "terms": "Part time, 6 to 12 months",
    "kind": "Recruitment",
    "match": 66,
    "notes": [],
