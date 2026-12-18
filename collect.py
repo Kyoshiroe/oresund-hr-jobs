@@ -142,7 +142,7 @@ def jobindex():
     found, seen = {}, 0
     town = re.compile(r"(?<!\w)(" + "|".join(map(re.escape, COPENHAGEN)) + r")(?!\w)")
     for words in DK_SEARCH:
-        for f in items(get("https://www.jobindex.dk/jobsoegning/storkoebenhavn.rss?" + urlencode({"q": words}), "application/rss+xml")):
+        for f in items(get("https://www.jobindex.dk/jobsoegning.rss?" + urlencode({"q": words}), "application/rss+xml")):  # all of Denmark
             seen += 1
             link = re.sub("^http:", "https:", f.get("link", "").strip())
             headline, text = plain(f.get("title")), plain(f.get("description"))
@@ -150,8 +150,8 @@ def jobindex():
             if text.startswith(title):  # the text repeats the title, then names the town
                 text = text[len(title):].strip()
             spot = town.search(text[:60])
-            if title and not spot and judge(title, ""):  # never guess the place
-                print("   skipped, town not recognised:", title, "|", text[:60])
+            if title and not spot and judge(title, ""):  # elsewhere in Denmark, or a town to add to COPENHAGEN
+                print("   skipped for its place:", title, "|", text[:40])
             if title and spot:
                 place = "Copenhagen" if spot[1] in ("København", "Storkøbenhavn") else spot[1]
                 text = re.sub(r"^.{0,30}?" + re.escape(spot[1]) + r"( [KVNSØ]{1,2}\b)?\W*", "", text)
