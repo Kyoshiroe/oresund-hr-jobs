@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T08:04+00:00",
+ "updated": "2026-12-18T08:10+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-18T08:04+00:00",
+   "updated": "2026-12-18T08:10+00:00",
    "count": 29
   },
   "Jobindex": {
-   "updated": "2026-12-18T08:04+00:00",
-   "count": 19
+   "updated": "2026-12-18T08:10+00:00",
+   "count": 18
   }
  },
  "jobs": [
@@ -546,6 +546,38 @@
    "source": "Platsbanken"
   },
   {
+   "id": "Jobindex-h1726591",
+   "title": "Er du vores nye lønkonsulent?",
+   "company": "Landsorganisationen Danske Daginstitutioner",
+   "place": "Vanløse",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1726591",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "text": "og mulighed for hjemmearbejde Har du styr på løn- og personaleadministration, og trives du med ansvar og tæt kontakt til kunder?",
+   "terms": "",
+   "kind": "Payroll",
+   "match": 68,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1726045",
+   "title": "Senior lønkonsulent – bliv interimkonsulent i PwC",
+   "company": "PwC",
+   "place": "Hellerup",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1726045",
+   "posted": "2026-12-17",
+   "deadline": "",
+   "text": "Aarhus C eller Ringsted Vil du bruge din erfaring med løndrift hos forskellige kunder – og samtidig udvikle dig inden for procesoptimering og interne kontroller?",
+   "terms": "",
+   "kind": "Payroll",
+   "match": 68,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
    "id": "Jobindex-h1725485",
    "title": "Knæk lønkoderne sammen os - bliv lønkonsulent i Hørsholm Kommune",
    "company": "Hørsholm Kommune",
@@ -746,24 +778,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1724902",
-   "title": "IT Solution Manager, HR & Workforce Solutions",
-   "company": "Synoptik A/S",
-   "place": "Herlev",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1724902",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "text": "Vil du være med til at udvikle og drive forretningskritiske HR- og Workforce-løsninger på tværs af Skandinavien?",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 65,
-   "notes": [
-    "Nordic role"
-   ],
-   "source": "Jobindex"
-  },
-  {
    "id": "Platsbanken-31840970",
    "title": "HR-strateg bemanningsplanering för krigsorganisation",
    "company": "Lunds kommun",
@@ -791,38 +805,6 @@
    "posted": "2026-12-11",
    "deadline": "",
    "text": "Vil du være med, når vi i HR sikrer rammerne om en velfungerende organisation, direktionsbetjening, lederunderstøttelse og høj trivsel?",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 62,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1721039",
-   "title": "Kickstart din karriere som kontorelev i HR",
-   "company": "Newsec Property Asset Management Denmark A/S",
-   "place": "Lyngby",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1721039",
-   "posted": "2026-12-01",
-   "deadline": "",
-   "text": "Du kommer helt tæt på hverdagen i HR og får en bred berøringsflade på tværs af huset. Vi supporterer ledere og medarbejdere med alt fra personaleadministration og HR-drift til rekruttering og HR-udvikling.",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 62,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1720322",
-   "title": "Kontorelev med speciale i administration – få praktisk erfaring med HR",
-   "company": "KAB",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1720322",
-   "posted": "2026-11-27",
-   "deadline": "",
-   "text": "Som kontorelev bliver du en del af HR og får en hverdag med administration, data, systemer og koordinering.",
    "terms": "",
    "kind": "Other HR",
    "match": 62,
