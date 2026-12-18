@@ -17,11 +17,12 @@ TODAY = NOW.date().isoformat()
 SWEDEN = {"1280": "Malmö", "1281": "Lund", "1282": "Landskrona", "1231": "Burlöv", "1233": "Vellinge", "1261": "Kävlinge",
           "1262": "Lomma", "1263": "Svedala", "1230": "Staffanstorp", "1285": "Eslöv"}
 SE_SEARCH = ["HR", "HR business partner", "HR-chef", "personalchef", "people partner", "HR-specialist", "HR-generalist", "lönespecialist", "rekryterare"]
-DK_SEARCH = ["hr", "hr business partner", "hr manager", "hr partner", "people partner", "people culture", "human resources", "personalejura", "løn", "payroll",
-             "talent", "learning development", "rekruttering"]
+DK_SEARCH = ["hr-partner", "hrbp", "business partner", "people partner", "hr-chef", "hr manager", "hr-konsulent", "hr consultant", "hr-koordinator", "hr coordinator",
+             "hr specialist", "hr generalist", "hr-medarbejder", "hr-administration", "personalejura", "personalechef", "human resources", "employee relations",
+             "people culture", "payroll", "lønkonsulent", "lønspecialist", "talent acquisition", "rekrutteringskonsulent", "organisationsudvikling"]
 COPENHAGEN = """København Copenhagen Storkøbenhavn Frederiksberg Hellerup Gentofte Lyngby Gladsaxe Søborg Herlev Ballerup Glostrup Brøndby Hvidovre Rødovre
 Albertslund Taastrup Høje-Taastrup Ishøj Vallensbæk Kastrup Tårnby Dragør Valby Vanløse Ørestad Nordhavn Østerbro Vesterbro Nørrebro Charlottenlund Klampenborg Virum
-Holte Birkerød Hørsholm Værløse Skovlunde Bagsværd Nærum Søborg Hedehusene Greve Vedbæk Rudersdal Furesø""".split()
+Holte Birkerød Hørsholm Værløse Skovlunde Bagsværd Nærum Søborg Hedehusene Greve Dyssegård Brønshøj Husum Sydhavn Amager Lundtofte Smørum Allerød Farum Lynge Vedbæk Rudersdal Furesø""".split()
 
 # (kind, match 0-100, words in the job title). The first line that fits decides.
 ROLES = [
@@ -29,7 +30,7 @@ ROLES = [
     ("HR leadership", 84, r"hr[ -]?(director|direktør|direktör)|chro\b|chief (people|human)|head of (hr|people|human)|vp,? (hr|people)"),
     ("HR leadership", 94, r"(chef|leder) (for|til) hr|chef för hr|hr[ -]?(manager|chef|leder|lead\b|ansvarlig|ansvarig)|people (&|and|og) culture (manager|lead)|people manager,? hr|personalechef|personalchef|human resources? manager|hr-? og .{0,25}chef"),
     ("HR generalist", 90, r"hr[ -]?(generalist|konsulent|konsult|advisor|adviser|specialist|rådgiver|professional|officer)|people (&|and) culture (specialist|consultant|generalist)|personalekonsulent|arbejdsmiljø.{0,20}hr|human resources? (generalist|specialist|consultant)"),
-    ("Labour law", 84, r"hr[ -]?juri|personalejur|ansættelsesret|arbetsrätt|labou?r law|employment law|employee relations|förhandlare|forhandl.{0,20}(hr|personale)"),
+    ("Labour law", 78, r"hr[ -]?juri|personalejur|ansættelsesret|arbetsrätt|labou?r law|employment law|employee relations|förhandlare|forhandl.{0,20}(hr|personale)"),
     ("HR administration", 86, r"hr[ -]?(koordinator|coordinator|administrator|administratör|assistent|assistant|medarbejder|operations|support|services?)|people operations|personaleadministra|personaladministra|hr ?(&|and|og|och) ?(payroll|løn|lön|office)"),
     ("Learning and development", 76, r"learning (&|and) development|\bl&d\b|talent (development|manage|partner)|leadership development|ledelsesudvikl|kompetenceudvikl|organi[sz]ation(al)? development|organisationsudvikl|organisationsutveckl|change manage"),
     ("Engagement and culture", 74, r"employee (experience|engagement)|employer brand|diversity|inclusion|people (&|and) culture|trivsel"),
@@ -39,14 +40,14 @@ ROLES = [
 ]
 NOT_WANTED = re.compile(r"studie|student|studerende|praktik|intern(ship)?\b|\btrainee|graduate|\belev\b|elevplads|lærling|ph\.?d|postdoc|working student|"
                         r"exjobb|examensarb|sommarjobb|sommerjob|volunteer|frivillig|developer|udvikler(?!.*hr)|utvecklare|engineer|ingeniør|ingenjör|sales|sælger|säljare|"
-                        r"nurse|sygeplejerske|sjuksköterska|socialrådgiver|lærer\b|lärare|software|data scientist|key account", re.I)
+                        r"nurse|sygeplejerske|sjuksköterska|socialrådgiver|lærer\b|lärare|software|data scientist|key account|advokat|produktion", re.I)
 EXTRAS = [  # words in the ad that raise the match, with the note shown on the page
     ("Nordic role", 3, r"nordic|nordisk|norden|scandinavia|skandinavi"),
     ("International", 2, r"international|internation|global|\bEMEA\b|european|europe\b"),
     ("Labour law", 2, r"labou?r law|employment law|ansættelsesret|arbetsrätt|personalejura"),
     ("Onboarding", 1, r"onboarding|introduktion av ny"),
     ("Change work", 1, r"change management|förändringsarb|förändringsled|forandring"),
-    ("Logistics", 2, r"logisti|transport|freight|shipping|supply chain"),
+    ("Logistics", 2, r"logisti[ck]|freight|supply chain|speditör|spedition"),
     ("Danish useful", 3, r"\bdanska\b|\bdanish\b"),
     ("German useful", 3, r"\btyska\b|\bgerman\b|\btysk\b"),
     ("Management team", 1, r"ledningsgrupp|ledergruppe|management team|leadership team"),
@@ -93,6 +94,7 @@ def judge(title, text):
 
 
 def job(source, key, title, company, place, area, url, posted, deadline, text, terms):
+    title = re.sub(r"\s*\|.*$", "", title) or title  # drop "| Company name" endings
     fit = judge(title, text)
     if not fit or not url.startswith("https://"):
         return None
@@ -101,7 +103,7 @@ def job(source, key, title, company, place, area, url, posted, deadline, text, t
 
 
 TERMS = {"Heltid": "Full time", "Deltid": "Part time", "Heltid/Deltid": "Full or part time", "Tills vidare": "Permanent", "6 månader eller längre": "6 months or longer",
-         "3 månader – upp till 6 månader": "3 to 6 months", "11 dagar - 3 månader": "Up to 3 months"}
+         "3 månader – upp till 6 månader": "3 to 6 months", "6 månader – upp till 12 månader": "6 to 12 months", "11 dagar – upp till 3 månader": "Up to 3 months"}
 
 
 def sweden():
@@ -131,56 +133,36 @@ def items(data):
         yield f
 
 
-def jobbank():
-    found = {}
-    for words in DK_SEARCH:
-        for f in items(get("https://jobbank.dk/job/rss?" + urlencode({"key": words, "amt": 2}), "application/rss+xml")):  # 2 = Greater Copenhagen
-            link, text = f.get("link", "").strip(), plain(f.get("description"))
-            key = re.search(r"/job/(\d+)", link)
-            m = re.match(r"(?P<terms>.*?) hos (?P<rest>.*?)\s*\(Ansøgningsfrist: (?P<end>[^)]*)\)\s*$", text)
-            if not key or not m or "Storkøbenhavn" not in m["rest"]:
-                continue
-            slug = link.split("/job/" + key[1] + "/")[-1].split("/")[0]
-            parts, company = m["rest"].split(", "), []
-            while parts and (not company or squash(", ".join(company)) != squash(slug) and not REGION.match(parts[0])):
-                company.append(parts.pop(0))
-            end = re.match(r"(\d\d)\.(\d\d)\.(\d{4})", m["end"])
-            regions = [p for p in parts if REGION.match(p)]
-            found[key[1]] = job("Jobbank", key[1], plain(f.get("title")), ", ".join(company),
-                                "Greater Copenhagen" + (f" and {len(regions) - 1} more areas" if len(regions) > 2 else ""), "Copenhagen",
-                                re.sub("^http:", "https:", link), f["day"], f"{end[3]}-{end[2]}-{end[1]}" if end else "", "",
-                                m["terms"].replace("Fuldtidsjob", "Full time").replace("Deltidsjob", "Part time").replace("Vikariat", "Temporary"))
-        time.sleep(1.5)
-    return found
-
-
 def squash(text):
     text = text.lower().replace("ø", "o").replace("æ", "ae").replace("å", "aa")
     return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", text))
 
 
-REGION = re.compile(r"(Storkøbenhavn|Øresundsregionen|.*sjælland|Bornholm|Fyn|.*jylland|Udlandet|Grønland|Færøerne|Hele landet|Christiansborg)", re.I)
-
-
 def jobindex():
-    found = {}
+    found, seen = {}, 0
     town = re.compile(r"(?<!\w)(" + "|".join(map(re.escape, COPENHAGEN)) + r")(?!\w)")
-    for words in DK_SEARCH[:8]:
-        for n, f in enumerate(items(get("https://www.jobindex.dk/jobsoegning.rss?" + urlencode({"q": words}), "application/rss+xml"))):
-            link, text = re.sub("^http:", "https:", f.get("link", "").strip()), plain(f.get("description"))
-            if n == 0:
-                print("   ", words, "|", f.get("title"), "|", link, "|", text[:200])
-            title, _, company = plain(f.get("title")).rpartition(", ")
-            spot = town.search(text[:400])
+    for words in DK_SEARCH:
+        for f in items(get("https://www.jobindex.dk/jobsoegning/storkoebenhavn.rss?" + urlencode({"q": words}), "application/rss+xml")):
+            seen += 1
+            link = re.sub("^http:", "https:", f.get("link", "").strip())
+            headline, text = plain(f.get("title")), plain(f.get("description"))
+            title, _, company = headline.rpartition(", ")
+            if text.startswith(title):  # the text repeats the title, then names the town
+                text = text[len(title):].strip()
+            spot = town.search(text[:60])
+            if title and not spot and judge(title, ""):  # never guess the place
+                print("   skipped, town not recognised:", title, "|", text[:60])
             if title and spot:
+                place = "Copenhagen" if spot[1] in ("København", "Storkøbenhavn") else spot[1]
+                text = re.sub(r"^.{0,30}?" + re.escape(spot[1]) + r"( [KVNSØ]{1,2}\b)?\W*", "", text)
                 key = link.rstrip("/").split("/")[-1]
-                found[key] = job("Jobindex", key, title, company, "Copenhagen" if spot[1] in ("København", "Storkøbenhavn") else spot[1], "Copenhagen", link, f["day"], "",
-                                 text, "")
+                found[key] = job("Jobindex", key, title.strip(), company, place, "Copenhagen", link, f["day"], "", text, "")
         time.sleep(1.5)
+    print(f"Jobindex: {seen} ads read")
     return found
 
 
-SOURCES = {"Platsbanken": sweden, "Jobbank": jobbank, "Jobindex": jobindex}
+SOURCES = {"Platsbanken": sweden, "Jobindex": jobindex}
 
 
 def main():
@@ -193,6 +175,12 @@ def main():
     for name, collect in SOURCES.items():
         try:
             found = [j for j in collect().values() if j]
+            if name == "Jobindex":
+                month = (NOW - timedelta(days=30)).date().isoformat()
+                now_ids = {j["id"] for j in found}
+                for j in old["jobs"]:
+                    if j["source"] == name and j["id"] not in now_ids and j["posted"] >= month and judge(j["title"], j["text"]):
+                        found.append(j)
             if not found:
                 raise ValueError("no matching jobs in the answer")
             sources[name] = {"updated": NOW.isoformat(timespec="minutes"), "count": len(found)}
