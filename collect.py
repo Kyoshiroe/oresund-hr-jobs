@@ -15,7 +15,7 @@ TODAY = NOW.date().isoformat()
 
 # Municipalities within roughly 30 minutes of Malmo
 SWEDEN = {"1280": "Malmö", "1281": "Lund", "1282": "Landskrona", "1231": "Burlöv", "1233": "Vellinge", "1261": "Kävlinge",
-          "1262": "Lomma", "1263": "Svedala", "1230": "Staffanstorp", "1285": "Eslöv"}
+          "1262": "Lomma", "1263": "Svedala", "1230": "Staffanstorp", "1285": "Eslöv", "1287": "Trelleborg", "1264": "Skurup"}
 SE_SEARCH = ["HR", "HR business partner", "HR-chef", "personalchef", "people partner", "HR-specialist", "HR-generalist", "lönespecialist", "rekryterare"]
 DK_SEARCH = ["hr-partner", "hrbp", "business partner", "people partner", "hr-chef", "hr manager", "hr-konsulent", "hr consultant", "hr-koordinator", "hr coordinator",
              "hr specialist", "hr generalist", "hr-medarbejder", "hr-administration", "personalejura", "personalechef", "human resources", "employee relations",
