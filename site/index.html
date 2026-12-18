@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Øresund HR Jobs</title>
+<meta name="description" content="Open HR jobs in Greater Copenhagen and within about 30 minutes of Malmö, updated every two hours.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f3fd1'/%3E%3Cpath d='M10 7h12v19l-6-5-6 5z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101218);--ink:light-dark(#14161c,#eef0f5);--soft:light-dark(#565b68,#a6acbb);--rule:light-dark(#e2e4ea,#2b2f3a);--fill:light-dark(#f4f5f8,#1a1d26);--blue:light-dark(#1f3fd1,#8fa4ff);--band:light-dark(#1f3fd1,#1a2c86);--on:light-dark(#fff,#0d1020);--good:light-dark(#0b6b45,#6fd6a8);--goodbg:light-dark(#e1f5ec,#12352a);--warn:light-dark(#a3330b,#ffab8a)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:140px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif}
+.w{max-width:1000px;margin:auto;padding-inline:max(4vw,16px)}
+h1,h2,p,ul{margin:0}a{color:inherit}
+button,select,input{font:inherit;color:inherit;min-height:44px;border:1px solid var(--rule);background:var(--bg);border-radius:10px;padding:8px 14px}
+button{cursor:pointer;font-weight:600}select{padding-right:8px}option{background:var(--bg);color:var(--ink)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#top{background:var(--band);color:#fff;padding-block:34px 30px}
+#top h1{font-size:clamp(30px,5vw,44px);font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+#top p{margin-top:10px;max-width:58ch;font-size:17px}#when{font-size:15px!important;font-weight:500}
+#bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding-block:12px}
+#bar .w{display:flex;flex-wrap:wrap;gap:10px}
+#tabs{display:flex;background:var(--fill);border-radius:10px;padding:3px}
+#tabs button{border:0;background:none;border-radius:8px;min-height:40px;padding:6px 16px}
+#tabs button[aria-pressed=true]{background:var(--blue);color:var(--on)}
+#find{flex:1 1 200px}
+@media(max-width:700px){#bar{top:-112px}#tabs{flex:1 1 100%;order:1}#tabs button{flex:1}#find{flex:1 1 100%}#bar select{flex:1 1 28%;padding-inline:8px 2px}}
+#count{padding-block:20px 4px;color:var(--soft);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;min-height:68px}
+#count button{margin-left:auto;font-size:15px}
+.j{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding-block:22px;border-top:1px solid var(--rule)}
+.j h2{font-size:20px;font-weight:600;line-height:1.28}.j h2 a{text-decoration:none}.j h2 a:hover{text-decoration:underline}
+.c{font-weight:500}.d{color:var(--soft);font-size:15px}.t{margin-top:8px;max-width:68ch}
+.g{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;font-size:14px;font-weight:500}.g span{background:var(--fill);border-radius:6px;padding:3px 9px}
+.g .m{background:var(--goodbg);color:var(--good);font-weight:600}.soon{color:var(--warn);font-weight:600}
+.a{display:flex;flex-direction:column;gap:8px;align-items:stretch;width:124px}
+.a a{display:grid;place-items:center;min-height:44px;border-radius:10px;background:var(--blue);color:var(--on);text-decoration:none;font-weight:600}
+.a button{display:flex;align-items:center;justify-content:center;gap:7px;padding-inline:8px}
+.a svg{width:15px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.a [aria-pressed=true]{border-color:var(--blue);color:var(--blue)}.a [aria-pressed=true] svg{fill:currentColor}
+@media(max-width:600px){.j{grid-template-columns:minmax(0,1fr)}.a{flex-direction:row;width:auto;margin-top:12px}.a>*{flex:1}}
+#none{padding-block:40px 80px;max-width:52ch}#none h2{font-size:22px;margin-bottom:6px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:9;background:var(--ink);color:var(--bg);border-radius:12px;padding:8px 8px 8px 18px;display:flex;gap:14px;align-items:center;box-shadow:0 6px 24px #0004;max-width:calc(100vw - 32px)}
+#toast button{background:none;border:0;text-decoration:underline}
+footer{border-top:1px solid var(--rule);margin-top:24px;padding-block:24px 48px;color:var(--soft);font-size:15px}footer p+p{margin-top:8px}
+</style></head><body>
+<header id="top"><div class="w"><h1>HR jobs around Copenhagen and Malmö</h1><p>Roles in Greater Copenhagen, and in Sweden within about 30 minutes of Malmö. Best matches come first.</p><p id="when" role="status">Loading jobs</p></div></header>
+<div id="bar"><div class="w">
+<div id="tabs" role="group" aria-label="Lists"><button id="tab-all" aria-pressed="true">All jobs</button><button id="tab-saved" aria-pressed="false">Saved</button></div>
+<input id="find" type="search" placeholder="Search jobs" aria-label="Search title or company">
+<select id="area" aria-label="Area"><option value="">All areas</option><option>Copenhagen</option><option>Malmö area</option></select>
+<select id="kind" aria-label="Type of job"><option value="">All types</option></select>
+<select id="sort" aria-label="Sort"><option value="match">Best match</option><option value="new">Newest</option><option value="end">Deadline</option></select>
+</div></div>
+<main class="w"><div id="count"><span id="n" role="status"></span><button id="clear" hidden>Clear filters</button></div><div id="list"></div><div id="none" hidden><h2></h2><p></p></div></main>
+<footer class="w"><p>Saved jobs are kept in this browser, separately for each person and device. Clearing the browser's data removes them.</p><p>The list is made automatically from the job title and ad text, so check the full ad. Jobs come from <span id="src">public job feeds</span>. This page never applies for a job.</p></footer>
+<div id="toast" role="status" hidden><span></span><button>Undo</button></div>
+<script>
+{
+const $=i=>document.getElementById(i),esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const KEY='hrjobs-saved',VIEW='hrjobs-view';
+let memory={},storageOk=true;
+// Saved jobs: {id:{savedAt,job}}. The whole job is kept, so it can be found even after the ad is taken down.
+const read=()=>{try{const s=JSON.parse(localStorage.getItem(KEY));return s&&typeof s==='object'?s:{}}catch{return memory}};
+const write=s=>{memory=s;try{localStorage.setItem(KEY,JSON.stringify(s))}catch{storageOk=false}};
+let data=null,trouble='',saved=read(),tab='all',timer;
+const day=d=>new Date(d+'T12:00'),today=()=>{const d=new Date();d.setHours(12,0,0,0);return d},gap=d=>Math.round((day(d)-today())/864e5);
+const nice=d=>day(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',...(day(d).getFullYear()!==new Date().getFullYear()&&{year:'numeric'})});
+const ago=d=>{const n=-gap(d);return n<=0?'Posted today':n===1?'Posted yesterday':n<31?`Posted ${n} days ago`:'Posted '+nice(d)};
+const ends=d=>{if(!d)return'No fixed deadline';const n=gap(d);return n<0?'<span class="soon">Deadline passed</span>':n<=5?`<span class="soon">${n===0?'Apply today':n===1?'Apply by tomorrow':'Apply by '+nice(d)}</span>`:'Apply by '+nice(d)};
+const level=m=>m>=90?'Strong match':m>=80?'Good match':'Related role';
+const row=(j,gone)=>`<article class="j" data-id="${esc(j.id)}"><div><h2>${/^https:\/\//.test(j.url)?`<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>`:esc(j.title)}</h2><p class="c">${esc(j.company)}</p><p class="d">${[esc(j.place),j.posted&&ago(j.posted),ends(j.deadline)].filter(Boolean).join(' · ')}</p>${j.text?`<p class="t">${esc(j.text)}</p>`:''}<p class="g"><span class="m">${level(j.match)}</span>${gone?'<span>No longer in the list</span>':''}${[j.kind,j.terms,...(j.notes||[])].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</p></div><div class="a"><a href="${esc(j.url)}" target="_blank" rel="noopener" aria-label="View ad: ${esc(j.title)}">View ad</a><button aria-pressed="${!!saved[j.id]}" aria-label="Save ${esc(j.title)}"><svg viewBox="0 0 15 18" aria-hidden="true"><path d="M2 2h11v14l-5.5-4.5L2 16z"/></svg><span>${saved[j.id]?'Saved':'Save'}</span></button></div></article>`;
+function draw(){
+  const live=new Map((data?.jobs||[]).map(j=>[j.id,j])),q=$('find').value.trim().toLowerCase(),area=$('area').value,kind=$('kind').value,by=$('sort').value;
+  const ids=Object.keys(saved),all=tab==='all'?[...live.values()]:ids.map(i=>live.get(i)||saved[i].job).filter(Boolean);
+  $('tab-saved').textContent=`Saved (${ids.length})`;
+  for(const t of['all','saved'])$('tab-'+t).setAttribute('aria-pressed',t===tab);
+  const list=all.filter(j=>(!area||j.area===area)&&(!kind||j.kind===kind)&&(!q||[j.title,j.company,j.place,j.kind].join(' ').toLowerCase().includes(q)));
+  list.sort(by==='new'?(a,b)=>b.posted.localeCompare(a.posted)||b.match-a.match:by==='end'?(a,b)=>(a.deadline||'9').localeCompare(b.deadline||'9'):(a,b)=>b.match-a.match||b.posted.localeCompare(a.posted));
+  $('list').innerHTML=list.map(j=>row(j,data&&!live.has(j.id))).join('');
+  const filtered=!!(q||area||kind);$('clear').hidden=!filtered;
+  $('n').textContent=all.length?(filtered?`${list.length} of ${all.length} jobs`:`${all.length} ${all.length===1?'job':'jobs'}`)+(tab==='saved'?' saved':''):'';
+  $('none').hidden=list.length>0||tab==='all'&&!data&&!trouble;
+  const[h,p]=all.length?['No jobs match these filters','Clear the filters or try another search.']:tab==='saved'?['No saved jobs yet','Press Save on a job you like and it will be waiting here.']:['The jobs could not be loaded','Check your connection and open the page again.'];
+  $('none').children[0].textContent=h;$('none').children[1].textContent=p;
+}
+function status(){
+  const t=[];
+  if(data){const late=Date.now()-new Date(data.updated)>12*36e5;t.push('Updated '+new Date(data.updated).toLocaleString('en-GB',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+'.');if(late)t.push('The automatic update looks late.')}
+  if(trouble)t.push(trouble);if(!storageOk)t.push('This browser is blocking storage, so saved jobs will be lost when you close the page.');
+  $('when').textContent=t.join(' ');
+}
+function toast(text,undo){$('toast').firstElementChild.textContent=text;$('toast').hidden=false;$('toast').lastElementChild.onclick=()=>{undo();$('toast').hidden=true};clearTimeout(timer);timer=setTimeout(()=>$('toast').hidden=true,7000)}
+function setSaved(id,entry){saved=read();if(entry)saved[id]=entry;else delete saved[id];write(saved);status()}
+$('list').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const id=b.closest('.j').dataset.id,was=saved[id];
+  if(was){setSaved(id,null);toast('Removed from saved',()=>{setSaved(id,was);draw()})}
+  else{const j=data.jobs.find(j=>j.id===id);setSaved(id,{savedAt:new Date().toISOString(),job:j});toast('Job saved',()=>{setSaved(id,null);draw()})}
+  if(tab==='saved')draw();
+  else{b.setAttribute('aria-pressed',!was);b.lastElementChild.textContent=was?'Save':'Saved';$('tab-saved').textContent=`Saved (${Object.keys(saved).length})`}
+});
+const keep=()=>{try{localStorage.setItem(VIEW,JSON.stringify({area:$('area').value,kind:$('kind').value,sort:$('sort').value}))}catch{}};
+// Each tab remembers how far down the person had scrolled
+const spot={all:0,saved:0};
+const show=t=>{if(t===tab)return;spot[tab]=scrollY;tab=t;draw();scrollTo(0,spot[t])};
+$('tab-all').onclick=()=>show('all');$('tab-saved').onclick=()=>show('saved');
+$('find').oninput=draw;for(const i of['area','kind','sort'])$(i).onchange=()=>{keep();draw()};
+$('clear').onclick=()=>{$('find').value='';$('area').value='';$('kind').value='';keep();draw()};
+addEventListener('storage',e=>{if(e.key===KEY){saved=read();draw()}});
+let view={};try{view=JSON.parse(localStorage.getItem(VIEW))||{}}catch{}
+$('area').value=view.area||'';$('sort').value=view.sort||'match';
+async function load(){
+  try{
+    const r=await fetch('jobs.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error(r.status);
+    const n=await r.json(),first=!data,changed=first||n.updated!==data.updated;data=n;trouble='';
+    if(changed){
+      const now=first?view.kind||'':$('kind').value,kinds=[...new Set(n.jobs.map(j=>j.kind))].sort();
+      $('kind').innerHTML='<option value="">All types</option>'+kinds.map(k=>`<option>${esc(k)}</option>`).join('');$('kind').value=kinds.includes(now)?now:'';
+      $('src').textContent=Object.keys(n.sources).map(s=>({Platsbanken:'Platsbanken (Arbetsförmedlingen)',Jobbank:'Akademikernes Jobbank'}[s]||s)).join(', ');draw();
+    }
+  }catch(e){console.error(e);trouble=data?'Could not check for newer jobs just now.':'The jobs could not be loaded.';if(!data)draw()}
+  status();
+}
+draw();load();setInterval(load,15*6e4);document.addEventListener('visibilitychange',()=>document.hidden||load());
+}
+</script></body></html>
