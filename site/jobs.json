@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19T14:40+00:00",
+ "updated": "2026-12-19T18:53+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-19T14:40+00:00",
+   "updated": "2026-12-19T18:53+00:00",
    "count": 33
   },
   "Jobindex": {
-   "updated": "2026-12-19T14:40+00:00",
-   "count": 23
+   "updated": "2026-12-19T18:53+00:00",
+   "count": 24
   }
  },
  "jobs": [
@@ -526,9 +526,27 @@
    "source": "Platsbanken"
   },
   {
+   "id": "Jobindex-h1726897",
+   "title": "Erfaren personalejurist til HR i PET",
+   "company": "Politiets Efterretningstjeneste",
+   "place": "Søborg",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1726897",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "text": "Har du solid viden om personalejura, ansættelsesret og arbejdsret, og kan du sætte din juridiske faglighed praktisk i spil i en organisation, der er i løbende udvikling?",
+   "terms": "",
+   "kind": "Labour law",
+   "match": 80,
+   "notes": [
+    "Labour law"
+   ],
+   "source": "Jobindex"
+  },
+  {
    "id": "Jobindex-h1723862",
    "title": "Personalejurist til HR i Digitaliseringsstyrelsen",
-   "company": "Økonomistyrelsen",
+   "company": "Digitaliseringsstyrelsen",
    "place": "Copenhagen",
    "area": "Copenhagen",
    "url": "https://www.jobindex.dk/vis-job/h1723862",
