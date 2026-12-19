@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T20:48+00:00",
+ "updated": "2026-12-19T01:41+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-18T20:48+00:00",
+   "updated": "2026-12-19T01:41+00:00",
    "count": 33
   },
   "Jobindex": {
-   "updated": "2026-12-18T20:48+00:00",
+   "updated": "2026-12-19T01:41+00:00",
    "count": 23
   }
  },
@@ -459,22 +459,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1723537",
-   "title": "HR Operations Specialist",
-   "company": "Weibel Scientific A/S",
-   "place": "Allerød",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1723537",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "text": "Vil du være med til at sikre og drive velfungerende HR-processer og en professionel HR-drift? Som vores nye HR Operations Specialist får du en central rolle i at sikre en effektiv og professionel HR-drift.",
-   "terms": "",
-   "kind": "HR administration",
-   "match": 86,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Jobindex-h1723670",
    "title": "Grønlandske Børn søger kollega til nyoprettet stilling som økonomi- og HR-medarbejder",
    "company": "Grønlandske Børn",
@@ -484,6 +468,22 @@
    "posted": "2026-12-09",
    "deadline": "",
    "text": "Har du bred erfaring med lønadministration, bogføring, HR mv., gode IT-kompetencer og mod på udvikling?",
+   "terms": "",
+   "kind": "HR administration",
+   "match": 86,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1723537",
+   "title": "HR Operations Specialist",
+   "company": "Weibel Scientific A/S",
+   "place": "Allerød",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1723537",
+   "posted": "2026-12-09",
+   "deadline": "",
+   "text": "Vil du være med til at sikre og drive velfungerende HR-processer og en professionel HR-drift? Som vores nye HR Operations Specialist får du en central rolle i at sikre en effektiv og professionel HR-drift.",
    "terms": "",
    "kind": "HR administration",
    "match": 86,
