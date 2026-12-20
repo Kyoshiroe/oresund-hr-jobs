@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T18:50+00:00",
+ "updated": "2026-12-20T23:51+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-20T18:50+00:00",
-   "count": 33
+   "updated": "2026-12-20T23:51+00:00",
+   "count": 32
   },
   "Jobindex": {
-   "updated": "2026-12-20T18:50+00:00",
-   "count": 24
+   "updated": "2026-12-20T23:51+00:00",
+   "count": 25
   }
  },
  "jobs": [
@@ -615,24 +615,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Platsbanken-31786581",
-   "title": "Rewards & HR Tech Specialist",
-   "company": "Thule Sweden AB",
-   "place": "Malmö",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31786581",
-   "posted": "2026-11-27",
-   "deadline": "2026-12-20",
-   "text": "Bring your life At Thule, we create products that help people bring the things they love along for the journey.",
-   "terms": "Full time, Permanent",
-   "kind": "Payroll",
-   "match": 70,
-   "notes": [
-    "International"
-   ],
-   "source": "Platsbanken"
-  },
-  {
    "id": "Jobindex-h1727048",
    "title": "Talent Acquisition Coordinator",
    "company": "If Skadeforsikring",
@@ -648,6 +630,22 @@
    "notes": [
     "Nordic role"
    ],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1718567",
+   "title": "Payroll & Reimbursement Teamleader",
+   "company": "Profil Optik",
+   "place": "Taastrup",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1718567",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "Brænder du for ledelse, og vil du stå i spidsen for vores løn- og refusionsområde, hvor høj kvalitet, struktur og rettidighed er i fokus?",
+   "terms": "",
+   "kind": "Payroll",
+   "match": 68,
+   "notes": [],
    "source": "Jobindex"
   },
   {
