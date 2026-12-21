@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-21T16:15+00:00",
+ "updated": "2026-12-21T23:15+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-21T16:15+00:00",
+   "updated": "2026-12-21T23:15+00:00",
    "count": 35
   },
   "Jobindex": {
-   "updated": "2026-12-21T16:15+00:00",
-   "count": 29
+   "updated": "2026-12-21T23:15+00:00",
+   "count": 31
   }
  },
  "jobs": [
@@ -428,6 +428,22 @@
    "source": "Platsbanken"
   },
   {
+   "id": "Jobindex-r14166315",
+   "title": "HR-konsulent med stærke kompetencer inden for løn, data og digitale løsninger på IT-Universitetet i København",
+   "company": "IT-Universitetet i København",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/r14166315",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "IT-Universitetet (ITU) søger en kollega, der har lyst til at blive en central del af vores HR-team og som trives med at arbejde i...",
+   "terms": "",
+   "kind": "HR generalist",
+   "match": 90,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
    "id": "Jobindex-r14148783",
    "title": "Løn- og personalekonsulent til Rødovre Kommune",
    "company": "Rødovre Kommune",
@@ -495,22 +511,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1723537",
-   "title": "HR Operations Specialist",
-   "company": "Weibel Scientific A/S",
-   "place": "Allerød",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1723537",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "text": "Vil du være med til at sikre og drive velfungerende HR-processer og en professionel HR-drift? Som vores nye HR Operations Specialist får du en central rolle i at sikre en effektiv og professionel HR-drift.",
-   "terms": "",
-   "kind": "HR administration",
-   "match": 86,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Jobindex-h1723670",
    "title": "Grønlandske Børn søger kollega til nyoprettet stilling som økonomi- og HR-medarbejder",
    "company": "Grønlandske Børn",
@@ -520,6 +520,22 @@
    "posted": "2026-12-09",
    "deadline": "",
    "text": "Har du bred erfaring med lønadministration, bogføring, HR mv., gode IT-kompetencer og mod på udvikling?",
+   "terms": "",
+   "kind": "HR administration",
+   "match": 86,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1723537",
+   "title": "HR Operations Specialist",
+   "company": "Weibel Scientific A/S",
+   "place": "Allerød",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1723537",
+   "posted": "2026-12-09",
+   "deadline": "",
+   "text": "Vil du være med til at sikre og drive velfungerende HR-processer og en professionel HR-drift? Som vores nye HR Operations Specialist får du en central rolle i at sikre en effektiv og professionel HR-drift.",
    "terms": "",
    "kind": "HR administration",
    "match": 86,
@@ -576,6 +592,24 @@
    "match": 80,
    "notes": [
     "Labour law"
+   ],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1727565",
+   "title": "Learning & Development Specialist III",
+   "company": "JBT Marel",
+   "place": "Kastrup",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1727565",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "Roskilde, Støvring og mulighed for hjemmearbejde As our L&D Specialist, you will play a key role in developing and implementing global learning curricula, driving our global L&D strategy and governance, and…",
+   "terms": "",
+   "kind": "Learning and development",
+   "match": 78,
+   "notes": [
+    "International"
    ],
    "source": "Jobindex"
   },
@@ -1039,22 +1073,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1727533",
-   "title": "HR-udviklingskonsulent med stærke analytiske kompetencer og en skarp pen",
-   "company": "Danmarks Meteorologiske Institut",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1727533",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "text": "Brænder du for HR- og organisationsudvikling og kan bidrage med stærke analytiske kompetencer og en skarp pen?",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 62,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Jobindex-h1727489",
    "title": "HR- og administrationskonsulent til Danmarks Naturfredningsforening",
    "company": "Danmarks Naturfredningsforening",
@@ -1064,6 +1082,22 @@
    "posted": "2026-12-21",
    "deadline": "",
    "text": "og mulighed for hjemmearbejde Vi søger en HR- og administrationskonsulent, der bliver den centrale person i vores HR-arbejde og får ansvar for den daglige personaleadministration.",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1727533",
+   "title": "HR-udviklingskonsulent med stærke analytiske kompetencer og en skarp pen",
+   "company": "Danmarks Meteorologiske Institut",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1727533",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "Brænder du for HR- og organisationsudvikling og kan bidrage med stærke analytiske kompetencer og en skarp pen?",
    "terms": "",
    "kind": "Other HR",
    "match": 62,
