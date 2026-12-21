@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-21T06:21+00:00",
+ "updated": "2026-12-21T16:15+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-21T06:21+00:00",
-   "count": 32
+   "updated": "2026-12-21T16:15+00:00",
+   "count": 35
   },
   "Jobindex": {
-   "updated": "2026-12-21T06:21+00:00",
-   "count": 25
+   "updated": "2026-12-21T16:15+00:00",
+   "count": 29
   }
  },
  "jobs": [
@@ -212,6 +212,42 @@
    "terms": "Full time, 6 months or longer",
    "kind": "HR partner",
    "match": 98,
+   "notes": [
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1727575",
+   "title": "HR-partner i PET",
+   "company": "Politiets Efterretningstjeneste",
+   "place": "Søborg",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1727575",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "Kan du rådgive ledere om ledelse uden selv at være leder? PET er i rivende udvikling, og vi udvider derfor vores HR-partner team, så vi kan understøtte og udvikle vores ledere i en tid med spændende…",
+   "terms": "",
+   "kind": "HR partner",
+   "match": 97,
+   "notes": [
+    "Change work"
+   ],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Platsbanken-31883206",
+   "title": "HR-chef för HR utveckling och strategiskt stöd",
+   "company": "Lunds kommun",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31883206",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-10",
+   "text": "Vill du vara med och ta ansvar för helheten i en dynamisk och växande kommun? Är du en fena på att utveckla styrning och målarbete och redo för ett delat ledarskap inom HR som präglas av tillit?",
+   "terms": "Full time, Permanent",
+   "kind": "HR leadership",
+   "match": 96,
    "notes": [
     "Labour law"
    ],
@@ -579,6 +615,26 @@
    "source": "Platsbanken"
   },
   {
+   "id": "Platsbanken-31884773",
+   "title": "Rekryterare till Axis Communications i Lund!",
+   "company": "StudentConsulting Sweden AB (publ)",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31884773",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-10",
+   "text": "Har du erfarenhet av rekrytering och gillar att skapa relationer? Vill du arbeta på ett internationellt och innovativt företag?",
+   "terms": "Full time, 6 months or longer",
+   "kind": "Recruitment",
+   "match": 71,
+   "notes": [
+    "Nordic role",
+    "International",
+    "Logistics"
+   ],
+   "source": "Platsbanken"
+  },
+  {
    "id": "Jobindex-h1723017",
    "title": "Nordic Payroll Specialist",
    "company": "MatchMaker",
@@ -797,6 +853,22 @@
    "source": "Jobindex"
   },
   {
+   "id": "Jobindex-h1727944",
+   "title": "Serbian-Speaking Recruitment Employee",
+   "company": "Viktech P/S",
+   "place": "Rødovre",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1727944",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "We are looking for an independent, outgoing, positive and committed person to recruit skilled Serbian tradespeople.",
+   "terms": "",
+   "kind": "Recruitment",
+   "match": 66,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
    "id": "Platsbanken-31873784",
    "title": "Rekryterare, vikariat, till GSF Rekrytering i Lund",
    "company": "REGION SKÅNE",
@@ -913,6 +985,24 @@
    "source": "Platsbanken"
   },
   {
+   "id": "Platsbanken-31883578",
+   "title": "Utvecklingssamordnare HR-avdelningen, stadskontoret",
+   "company": "Malmö kommun",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31883578",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-10",
+   "text": "Ref: 20262480 Vill du ha en central roll där du bidrar till att utveckla och samordna det strategiska HR-arbetet i Malmö stad?",
+   "terms": "Full time, Permanent",
+   "kind": "Other HR",
+   "match": 63,
+   "notes": [
+    "Management team"
+   ],
+   "source": "Platsbanken"
+  },
+  {
    "id": "Jobindex-h1727394",
    "title": "Ledelseskonsulent til HR, office management og ledelsesunderstøttelse - barselsvikariat",
    "company": "Børnehjælpsdagen",
@@ -947,6 +1037,38 @@
     "Change work"
    ],
    "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1727533",
+   "title": "HR-udviklingskonsulent med stærke analytiske kompetencer og en skarp pen",
+   "company": "Danmarks Meteorologiske Institut",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1727533",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "Brænder du for HR- og organisationsudvikling og kan bidrage med stærke analytiske kompetencer og en skarp pen?",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1727489",
+   "title": "HR- og administrationskonsulent til Danmarks Naturfredningsforening",
+   "company": "Danmarks Naturfredningsforening",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1727489",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "og mulighed for hjemmearbejde Vi søger en HR- og administrationskonsulent, der bliver den centrale person i vores HR-arbejde og får ansvar for den daglige personaleadministration.",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
+   "source": "Jobindex"
   },
   {
    "id": "Platsbanken-31871457",
