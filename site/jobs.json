@@ -1,16 +1,35 @@
 {
- "updated": "2026-12-22T07:03+00:00",
+ "updated": "2026-12-22T16:10+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-22T07:03+00:00",
-   "count": 35
+   "updated": "2026-12-22T16:10+00:00",
+   "count": 36
   },
   "Jobindex": {
-   "updated": "2026-12-22T07:03+00:00",
-   "count": 34
+   "updated": "2026-12-22T16:10+00:00",
+   "count": 40
   }
  },
  "jobs": [
+  {
+   "id": "Platsbanken-31889851",
+   "title": "HR-Partner vikariat institutionen för experimentell medicinsk vetenskap",
+   "company": "Lunds Universitet",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31889851",
+   "posted": "2026-12-22",
+   "deadline": "2027-01-14",
+   "text": "Lunds universitet grundades 1666 och rankas återkommande som ett av världens främsta lärosäten. Här finns omkring 46 000 studenter och 8 500 medarbetare i Lund, Helsingborg och Malmö.",
+   "terms": "Full time, 6 months or longer",
+   "kind": "HR partner",
+   "match": 99,
+   "notes": [
+    "International",
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
   {
    "id": "Platsbanken-31874707",
    "title": "HR-partner till Eslövs kommun med uppdrag mot MERAB",
@@ -46,25 +65,6 @@
    "notes": [
     "International",
     "Labour law"
-   ],
-   "source": "Platsbanken"
-  },
-  {
-   "id": "Platsbanken-31860772",
-   "title": "Senior HR Partner",
-   "company": "JobBusters Aktiebolag",
-   "place": "Lund",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31860772",
-   "posted": "2026-12-16",
-   "deadline": "2027-06-14",
-   "text": "Din nya roll Till vår kund i Lund söker vi nu en erfaren och driven Senior HR-partner som vill ta sig an ett spännande uppdrag med fokus på att bygga upp och etablera en välfungerande HR-funktion från grunden.",
-   "terms": "",
-   "kind": "HR partner",
-   "match": 99,
-   "notes": [
-    "Labour law",
-    "Onboarding"
    ],
    "source": "Platsbanken"
   },
@@ -302,6 +302,24 @@
    "source": "Jobindex"
   },
   {
+   "id": "Jobindex-h1728254",
+   "title": "Human Resources Manager til hoteloperatør i hastig vækst",
+   "company": "Nord Collection A/S",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728254",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "text": "Nord Collection driver hoteller i København og Aarhus, og vi går fra 425 til 1.200 hotellejligheder på to år. Som vores første HR Manager bygger du HR-funktionen op fra bunden og former den selv.",
+   "terms": "",
+   "kind": "HR leadership",
+   "match": 95,
+   "notes": [
+    "Onboarding"
+   ],
+   "source": "Jobindex"
+  },
+  {
    "id": "Platsbanken-31787350",
    "title": "Lön & HR Specialist",
    "company": "Nordic Sugar AB",
@@ -372,6 +390,24 @@
    "source": "Platsbanken"
   },
   {
+   "id": "Jobindex-h1728621",
+   "title": "HR-konsulent med stærke kompetencer inden for løn, data og digitale løsninger",
+   "company": "IT-Universitetet i København",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728621",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "text": "Du bliver en vigtig sparringspartner på lønområdet, hvor du ikke blot fungerer som kontrolinstans, men kommer med faglig viden, kvalitetssikring og nye perspektiver.",
+   "terms": "",
+   "kind": "HR generalist",
+   "match": 92,
+   "notes": [
+    "International"
+   ],
+   "source": "Jobindex"
+  },
+  {
    "id": "Platsbanken-31872356",
    "title": "Erfaren HR-konsult till fastighets- och gatukontoret",
    "company": "Malmö kommun",
@@ -408,24 +444,20 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Platsbanken-31706281",
-   "title": "HR Coordinator",
-   "company": "Najell AB",
-   "place": "Lund",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31706281",
-   "posted": "2026-11-09",
-   "deadline": "2027-05-08",
-   "text": "Ready to make an impact at one of Sweden's fastest-growing companies? At Najell, we empower the next generation of parents to live freely and do parenthood on their own terms.",
-   "terms": "Full time, Permanent",
-   "kind": "HR administration",
-   "match": 91,
-   "notes": [
-    "Nordic role",
-    "Labour law",
-    "Onboarding"
-   ],
-   "source": "Platsbanken"
+   "id": "Jobindex-h1728716",
+   "title": "Engageret administrativ HR-konsulent til sagsbehandling",
+   "company": "Politi",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728716",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "text": "og mulighed for hjemmearbejde Din hovedopgave er sagsbehandling af primært sygesager. Vejledning og rådgivning af ledere er en væsentlig opgave, og det er derfor vigtigt, at du motiveres af klar og målrettet…",
+   "terms": "",
+   "kind": "HR generalist",
+   "match": 90,
+   "notes": [],
+   "source": "Jobindex"
   },
   {
    "id": "Jobindex-r14166315",
@@ -493,6 +525,40 @@
     "Onboarding"
    ],
    "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31890222",
+   "title": "HR-administratör med inriktning rekrytering",
+   "company": "Lunds kommun",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31890222",
+   "posted": "2026-12-22",
+   "deadline": "2027-01-10",
+   "text": "Om rollen och dina arbetsuppgifter Bemanningsenheten är en del av barn- och skolförvaltningens HR-avdelning och har som främsta uppgift att ansvara för förskolornas vikariebemanning.",
+   "terms": "Full time, Permanent",
+   "kind": "HR administration",
+   "match": 88,
+   "notes": [
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-r14168300",
+   "title": "HR-medarbejder til rekrutteringsprojekt",
+   "company": "Moment",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/r14168300",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "text": "Har du erfaring med HR-administration i staten, og er du hjemmevant i Statens HR?",
+   "terms": "",
+   "kind": "HR administration",
+   "match": 86,
+   "notes": [],
+   "source": "Jobindex"
   },
   {
    "id": "Platsbanken-31830911",
@@ -627,6 +693,24 @@
    "kind": "Labour law",
    "match": 78,
    "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1728781",
+   "title": "Sektionschef for Organisationsudvikling og Uddannelse i Den Fælles Sterilcentral i Region Østdanmark",
+   "company": "Region Hovedstaden",
+   "place": "Herlev",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728781",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "text": "og København Ø Vil du være med til at forme en organisation i bevægelse og bidrage til, at Den Fælles Sterilcentral lykkes med de forandringer, vi står midt i?",
+   "terms": "",
+   "kind": "Learning and development",
+   "match": 77,
+   "notes": [
+    "Change work"
+   ],
    "source": "Jobindex"
   },
   {
@@ -1105,6 +1189,38 @@
    "source": "Platsbanken"
   },
   {
+   "id": "Platsbanken-31888652",
+   "title": "Utvecklingssamordnare till HR-avdelningen",
+   "company": "Malmö kommun",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31888652",
+   "posted": "2026-12-22",
+   "deadline": "2027-01-13",
+   "text": "Ref: 20262712 Arbetsuppgifter Nu söker vi två utvecklingssamordnare till ettåriga vikariat på HR-avdelningen inomfunktionsstödsförvaltningen.",
+   "terms": "Full time, 6 months or longer",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1728271",
+   "title": "HR-driftskonsulenter til Koncern HR",
+   "company": "Ministeriet For Samfundssikkerhed og Beredskab",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728271",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "text": "Har du erfaring med statslig HR-administration, løn og ansættelsesvilkår? I Koncern HR søger vi flere dygtige HR-driftskonsulenter, der vil være med til at sikre en professionel og velfungerende understøttelse…",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
    "id": "Jobindex-h1728215",
    "title": "HR Legal Partner",
    "company": "TDC Brands",
@@ -1121,22 +1237,6 @@
    "source": "Jobindex"
   },
   {
-   "id": "Jobindex-h1727533",
-   "title": "HR-udviklingskonsulent med stærke analytiske kompetencer og en skarp pen",
-   "company": "Danmarks Meteorologiske Institut",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1727533",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "text": "Brænder du for HR- og organisationsudvikling og kan bidrage med stærke analytiske kompetencer og en skarp pen?",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 62,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Jobindex-h1727489",
    "title": "HR- og administrationskonsulent til Danmarks Naturfredningsforening",
    "company": "Danmarks Naturfredningsforening",
@@ -1146,6 +1246,22 @@
    "posted": "2026-12-21",
    "deadline": "",
    "text": "og mulighed for hjemmearbejde Vi søger en HR- og administrationskonsulent, der bliver den centrale person i vores HR-arbejde og får ansvar for den daglige personaleadministration.",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1727533",
+   "title": "HR-udviklingskonsulent med stærke analytiske kompetencer og en skarp pen",
+   "company": "Danmarks Meteorologiske Institut",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1727533",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "Brænder du for HR- og organisationsudvikling og kan bidrage med stærke analytiske kompetencer og en skarp pen?",
    "terms": "",
    "kind": "Other HR",
    "match": 62,
