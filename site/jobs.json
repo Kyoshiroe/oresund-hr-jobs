@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-21T23:15+00:00",
+ "updated": "2026-12-22T07:03+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-21T23:15+00:00",
+   "updated": "2026-12-22T07:03+00:00",
    "count": 35
   },
   "Jobindex": {
-   "updated": "2026-12-21T23:15+00:00",
-   "count": 31
+   "updated": "2026-12-22T07:03+00:00",
+   "count": 34
   }
  },
  "jobs": [
@@ -723,6 +723,22 @@
    "source": "Jobindex"
   },
   {
+   "id": "Jobindex-h1717287",
+   "title": "Payroll & Data Specialist",
+   "company": "Copenhagen Malmö Port",
+   "place": "Nordhavn",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1717287",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "text": "Vil du kombinere din payroll-ekspertise med data, systemer og automatisering – og være med til at udvikle fremtidens HR-drift?",
+   "terms": "",
+   "kind": "Payroll",
+   "match": 68,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
    "id": "Jobindex-h1718567",
    "title": "Payroll & Reimbursement Teamleader",
    "company": "Profil Optik",
@@ -732,6 +748,22 @@
    "posted": "2026-12-21",
    "deadline": "",
    "text": "Brænder du for ledelse, og vil du stå i spidsen for vores løn- og refusionsområde, hvor høj kvalitet, struktur og rettidighed er i fokus?",
+   "terms": "",
+   "kind": "Payroll",
+   "match": 68,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1728106",
+   "title": "Compliance- og lønkonsulent i Søborg",
+   "company": "MT Højgaard Danmark A/S",
+   "place": "Søborg",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728106",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "Vil du automatisere manuelle arbejdsgange og hjælpe med at få lønkørslerne sikkert i mål? Cirka halvdelen af din tid går med automatisering, systemopsætning og udvikling af lønprocesser, og den anden halvdel…",
    "terms": "",
    "kind": "Payroll",
    "match": 68,
@@ -1073,15 +1105,15 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1727489",
-   "title": "HR- og administrationskonsulent til Danmarks Naturfredningsforening",
-   "company": "Danmarks Naturfredningsforening",
+   "id": "Jobindex-h1728215",
+   "title": "HR Legal Partner",
+   "company": "TDC Brands",
    "place": "Copenhagen",
    "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1727489",
-   "posted": "2026-12-21",
+   "url": "https://www.jobindex.dk/vis-job/h1728215",
+   "posted": "2026-12-22",
    "deadline": "",
-   "text": "og mulighed for hjemmearbejde Vi søger en HR- og administrationskonsulent, der bliver den centrale person i vores HR-arbejde og får ansvar for den daglige personaleadministration.",
+   "text": "Hos TDC Brands søger vi en erfaren HR Legal Partner, der trives med en bred juridisk rolle, tæt samarbejde med ledere og kolleger og muligheden for at følge sagerne hele vejen fra juridisk vurdering til…",
    "terms": "",
    "kind": "Other HR",
    "match": 62,
@@ -1098,6 +1130,22 @@
    "posted": "2026-12-21",
    "deadline": "",
    "text": "Brænder du for HR- og organisationsudvikling og kan bidrage med stærke analytiske kompetencer og en skarp pen?",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1727489",
+   "title": "HR- og administrationskonsulent til Danmarks Naturfredningsforening",
+   "company": "Danmarks Naturfredningsforening",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1727489",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "og mulighed for hjemmearbejde Vi søger en HR- og administrationskonsulent, der bliver den centrale person i vores HR-arbejde og får ansvar for den daglige personaleadministration.",
    "terms": "",
    "kind": "Other HR",
    "match": 62,
