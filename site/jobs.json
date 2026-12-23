@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T11:50+00:00",
+ "updated": "2026-12-23T19:19+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-23T11:50+00:00",
-   "count": 38
+   "updated": "2026-12-23T19:19+00:00",
+   "count": 39
   },
   "Jobindex": {
    "updated": "2026-12-23T11:50+00:00",
@@ -1053,6 +1053,25 @@
     "Onboarding"
    ],
    "source": "Jobindex"
+  },
+  {
+   "id": "Platsbanken-31897846",
+   "title": "HR -partner till Juridiska fakultetens kansli",
+   "company": "Lunds Universitet",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31897846",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-20",
+   "text": "Lunds universitet grundades 1666 och rankas återkommande som ett av världens främsta lärosäten. Här finns omkring 46 000 studenter och 8 500 medarbetare i Lund, Helsingborg och Malmö.",
+   "terms": "Full time, Permanent",
+   "kind": "Other HR",
+   "match": 66,
+   "notes": [
+    "International",
+    "Labour law"
+   ],
+   "source": "Platsbanken"
   },
   {
    "id": "Platsbanken-31896990",
