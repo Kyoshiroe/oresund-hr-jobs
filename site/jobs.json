@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T21:41+00:00",
+ "updated": "2026-12-23T02:56+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-22T21:41+00:00",
-   "count": 36
+   "updated": "2026-12-23T02:56+00:00",
+   "count": 37
   },
   "Jobindex": {
-   "updated": "2026-12-22T21:41+00:00",
+   "updated": "2026-12-23T02:56+00:00",
    "count": 40
   }
  },
@@ -440,6 +440,26 @@
    "match": 92,
    "notes": [
     "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31706281",
+   "title": "HR Coordinator",
+   "company": "Najell AB",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31706281",
+   "posted": "2026-11-09",
+   "deadline": "2027-05-08",
+   "text": "Ready to make an impact at one of Sweden's fastest-growing companies? At Najell, we empower the next generation of parents to live freely and do parenthood on their own terms.",
+   "terms": "Full time, Permanent",
+   "kind": "HR administration",
+   "match": 91,
+   "notes": [
+    "Nordic role",
+    "Labour law",
+    "Onboarding"
    ],
    "source": "Platsbanken"
   },
