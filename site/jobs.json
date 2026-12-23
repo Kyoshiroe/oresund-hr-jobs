@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T02:56+00:00",
+ "updated": "2026-12-23T11:50+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-23T02:56+00:00",
-   "count": 37
+   "updated": "2026-12-23T11:50+00:00",
+   "count": 38
   },
   "Jobindex": {
-   "updated": "2026-12-23T02:56+00:00",
-   "count": 40
+   "updated": "2026-12-23T11:50+00:00",
+   "count": 43
   }
  },
  "jobs": [
@@ -426,24 +426,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Platsbanken-31862069",
-   "title": "Senior HR-konsult till kund i Lund!",
-   "company": "Sway Sourcing Sweden Aktiebolag",
-   "place": "Lund",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31862069",
-   "posted": "2026-12-16",
-   "deadline": "2027-06-14",
-   "text": "Vill du göra verklig skillnad genom att skapa struktur, trygghet och långsiktigt hållbara HR-processer?",
-   "terms": "Full time, Up to 3 months",
-   "kind": "HR generalist",
-   "match": 92,
-   "notes": [
-    "Labour law"
-   ],
-   "source": "Platsbanken"
-  },
-  {
    "id": "Platsbanken-31706281",
    "title": "HR Coordinator",
    "company": "Najell AB",
@@ -461,6 +443,22 @@
     "Labour law",
     "Onboarding"
    ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31896058",
+   "title": "HR-specialist",
+   "company": "Burlövs kommun",
+   "place": "Burlöv",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896058",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-17",
+   "text": "Burlöv är en spännande kommun i tillväxtregionen mellan Malmö och Lund. Vi har en nära organisationskultur som möjliggör och betonar samarbete, innovation och ett hållbart arbetsliv.",
+   "terms": "Full time, Permanent",
+   "kind": "HR generalist",
+   "match": 90,
+   "notes": [],
    "source": "Platsbanken"
   },
   {
@@ -664,6 +662,24 @@
    "source": "Platsbanken"
   },
   {
+   "id": "Jobindex-h1728960",
+   "title": "Personalejurist",
+   "company": "Politi",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728960",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "text": "og mulighed for hjemmearbejde Personalejura søger en jurist til behandling af individuelle arbejdsretlige sager.",
+   "terms": "",
+   "kind": "Labour law",
+   "match": 80,
+   "notes": [
+    "Labour law"
+   ],
+   "source": "Jobindex"
+  },
+  {
    "id": "Jobindex-h1726897",
    "title": "Erfaren personalejurist til HR i PET",
    "company": "Politiets Efterretningstjeneste",
@@ -731,6 +747,22 @@
    "notes": [
     "Change work"
    ],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1728827",
+   "title": "Chef for Organisationsudvikling, ledelse og HR",
+   "company": "Genitor ApS",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728827",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "text": "Vil du give en voksende organisation det organisatoriske fundament, der skal bære den frem mod 2030?",
+   "terms": "",
+   "kind": "Learning and development",
+   "match": 76,
+   "notes": [],
    "source": "Jobindex"
   },
   {
@@ -1020,6 +1052,38 @@
    "notes": [
     "Onboarding"
    ],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Platsbanken-31896990",
+   "title": "Rekryteringsföretag sökes för CIO/CDO-rekrytering",
+   "company": "Agile Resources AB",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896990",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-22",
+   "text": "En verksamhet inom energisektorn söker en leverantör för en komplett chefsrekrytering. Uppdraget omfattar search, urval, bedömning, tester, referenser, kandidatpresentation och stöd fram till avtal.",
+   "terms": "Full time, Permanent",
+   "kind": "Recruitment",
+   "match": 66,
+   "notes": [],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1728564",
+   "title": "Rekrutteringskonsulenter",
+   "company": "Politi",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728564",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "text": "Brænder du for rekruttering, og motiveres du af at finde de rette kandidater til de rette opgaver? Københavns Politi søger engagerede og nysgerrige rekrutteringskonsulenter til vores HR-afdeling.",
+   "terms": "",
+   "kind": "Recruitment",
+   "match": 66,
+   "notes": [],
    "source": "Jobindex"
   },
   {
