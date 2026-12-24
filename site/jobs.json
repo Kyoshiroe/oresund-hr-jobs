@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T19:19+00:00",
+ "updated": "2026-12-24T00:50+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-23T19:19+00:00",
-   "count": 39
+   "updated": "2026-12-24T00:50+00:00",
+   "count": 38
   },
   "Jobindex": {
    "updated": "2026-12-23T11:50+00:00",
@@ -1187,22 +1187,6 @@
     "Change work",
     "Management team"
    ],
-   "source": "Platsbanken"
-  },
-  {
-   "id": "Platsbanken-31806900",
-   "title": "Rekryteringsspecialist till verksamhetsnära HR Malmö, Vikariat",
-   "company": "Kriminalvården",
-   "place": "Malmö",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31806900",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-23",
-   "text": "Om Kriminalvården Kriminalvården växer – vi bygger nytt, bygger om och bygger till och söker nu fler medarbetare. Vårt viktigaste mål är att minska återfall i brott – att bryta den onda cirkeln.",
-   "terms": "Full time, 6 months or longer",
-   "kind": "Recruitment",
-   "match": 66,
-   "notes": [],
    "source": "Platsbanken"
   },
   {
