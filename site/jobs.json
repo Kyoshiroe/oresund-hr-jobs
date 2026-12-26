@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T02:38+00:00",
+ "updated": "2026-12-26T09:07+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-26T02:38+00:00",
-   "count": 38
+   "updated": "2026-12-26T09:07+00:00",
+   "count": 39
   },
   "Jobindex": {
    "updated": "2026-12-23T11:50+00:00",
@@ -385,6 +385,24 @@
    "match": 94,
    "notes": [
     "International",
+    "Labour law"
+   ],
+   "source": "Platsbanken"
+  },
+  {
+   "id": "Platsbanken-31900959",
+   "title": "HR-generalist till HSB Skåne i Lund",
+   "company": "Isaksson Rekrytering & Bemanning AB",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31900959",
+   "posted": "2026-12-26",
+   "deadline": "2027-01-25",
+   "text": "HSB Skåne är en medlemsägd organisation som bygger, hyr ut och förvaltar bostäder i 17 skånska kommuner.",
+   "terms": "Full time, Permanent",
+   "kind": "HR generalist",
+   "match": 92,
+   "notes": [
     "Labour law"
    ],
    "source": "Platsbanken"
