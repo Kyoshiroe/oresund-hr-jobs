@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-26T09:07+00:00",
+ "updated": "2026-12-26T16:39+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-26T09:07+00:00",
+   "updated": "2026-12-26T16:39+00:00",
    "count": 39
-  },
-  "Jobindex": {
-   "updated": "2026-12-23T11:50+00:00",
-   "count": 43
   }
  },
  "jobs": [
@@ -164,24 +160,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1726568",
-   "title": "HR-partner med fokus på rekruttering, ansættelse og personalejura",
-   "company": "Erhvervsakademi København",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1726568",
-   "posted": "2026-12-17",
-   "deadline": "",
-   "text": "Vil du være den faglige sparringspartner, som hjælper ledere sikkert gennem rekrutterings- og ansættelsesprocesser?",
-   "terms": "",
-   "kind": "HR partner",
-   "match": 98,
-   "notes": [
-    "Labour law"
-   ],
-   "source": "Jobindex"
-  },
-  {
    "id": "Platsbanken-31860742",
    "title": "HR partner till Eslövs kommun",
    "company": "Eslövs kommun",
@@ -218,24 +196,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1727575",
-   "title": "HR-partner i PET",
-   "company": "Politiets Efterretningstjeneste",
-   "place": "Søborg",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1727575",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "text": "Kan du rådgive ledere om ledelse uden selv at være leder? PET er i rivende udvikling, og vi udvider derfor vores HR-partner team, så vi kan understøtte og udvikle vores ledere i en tid med spændende…",
-   "terms": "",
-   "kind": "HR partner",
-   "match": 97,
-   "notes": [
-    "Change work"
-   ],
-   "source": "Jobindex"
-  },
-  {
    "id": "Platsbanken-31883206",
    "title": "HR-chef för HR utveckling och strategiskt stöd",
    "company": "Lunds kommun",
@@ -252,72 +212,6 @@
     "Labour law"
    ],
    "source": "Platsbanken"
-  },
-  {
-   "id": "Jobindex-h1727382",
-   "title": "HR-partner til en styrelse med en central rolle i den grønne dagsorden",
-   "company": "Styrelsen for Grøn Arealomlægning og Vandmiljø",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1727382",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "text": "eller Odense C Har du erfaring med HR-partneropgaver og personalejuridiske problemstillinger, og er du god til at kommunikere?",
-   "terms": "",
-   "kind": "HR partner",
-   "match": 96,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1725506",
-   "title": "Vil du være chef for HR-partnere og rekruttering i Forsvarets Efterretningstjeneste?",
-   "company": "Forsvarets Efterretningstjeneste",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1725506",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "text": "Vores ambition er at drive forretningsorienteret HR, hvor vi til en hver tid gør os umage med at levere en fleksibel og relevant HR-rådgivning.",
-   "terms": "",
-   "kind": "HR partner",
-   "match": 96,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1725093",
-   "title": "HR-partner til BIOFOS – tæt på driften, og fokus på at udvikle HR",
-   "company": "BIOFOS",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1725093",
-   "posted": "2026-12-15",
-   "deadline": "",
-   "text": "Vil du rådgive ledere i hverdagen og tage ansvar for at gøre vores HR-praksis bedre? Hos BIOFOS får du som erfaren HR-partner selvstændigt ansvar for facilitering af rekrutteringer, ledelsessparring og…",
-   "terms": "",
-   "kind": "HR partner",
-   "match": 96,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1728254",
-   "title": "Human Resources Manager til hoteloperatør i hastig vækst",
-   "company": "Nord Collection A/S",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728254",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "text": "Nord Collection driver hoteller i København og Aarhus, og vi går fra 425 til 1.200 hotellejligheder på to år. Som vores første HR Manager bygger du HR-funktionen op fra bunden og former den selv.",
-   "terms": "",
-   "kind": "HR leadership",
-   "match": 95,
-   "notes": [
-    "Onboarding"
-   ],
-   "source": "Jobindex"
   },
   {
    "id": "Platsbanken-31787350",
@@ -337,38 +231,6 @@
     "Labour law"
    ],
    "source": "Platsbanken"
-  },
-  {
-   "id": "Jobindex-h1724549",
-   "title": "HR-chef",
-   "company": "Rudersdal Kommune",
-   "place": "Holte",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1724549",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "text": "og mulighed for hjemmearbejde Vil du være med til at skabe én enkel og sammenhængende indgang til HR, løn og personale, så kommunens ledere og medarbejdere altid ved, hvor de kan få hjælp?",
-   "terms": "",
-   "kind": "HR leadership",
-   "match": 94,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1722962",
-   "title": "Energisk HR-chef til Jespers Torvekøkken",
-   "company": "Jespers Torvekøkken ApS",
-   "place": "Søborg",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1722962",
-   "posted": "2026-12-08",
-   "deadline": "",
-   "text": "Har du modet til at bygge vores HR-funktion op fra bunden? Og motiveres du af at skabe noget nyt, sætte retning, sætte dit eget hold og få tingene til at ske i praksis?",
-   "terms": "",
-   "kind": "HR leadership",
-   "match": 94,
-   "notes": [],
-   "source": "Jobindex"
   },
   {
    "id": "Platsbanken-31742110",
@@ -406,24 +268,6 @@
     "Labour law"
    ],
    "source": "Platsbanken"
-  },
-  {
-   "id": "Jobindex-h1728621",
-   "title": "HR-konsulent med stærke kompetencer inden for løn, data og digitale løsninger",
-   "company": "IT-Universitetet i København",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728621",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "text": "Du bliver en vigtig sparringspartner på lønområdet, hvor du ikke blot fungerer som kontrolinstans, men kommer med faglig viden, kvalitetssikring og nye perspektiver.",
-   "terms": "",
-   "kind": "HR generalist",
-   "match": 92,
-   "notes": [
-    "International"
-   ],
-   "source": "Jobindex"
   },
   {
    "id": "Platsbanken-31872356",
@@ -480,70 +324,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1728716",
-   "title": "Engageret administrativ HR-konsulent til sagsbehandling",
-   "company": "Politi",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728716",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "text": "og mulighed for hjemmearbejde Din hovedopgave er sagsbehandling af primært sygesager. Vejledning og rådgivning af ledere er en væsentlig opgave, og det er derfor vigtigt, at du motiveres af klar og målrettet…",
-   "terms": "",
-   "kind": "HR generalist",
-   "match": 90,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-r14166315",
-   "title": "HR-konsulent med stærke kompetencer inden for løn, data og digitale løsninger på IT-Universitetet i København",
-   "company": "IT-Universitetet i København",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/r14166315",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "text": "IT-Universitetet (ITU) søger en kollega, der har lyst til at blive en central del af vores HR-team og som trives med at arbejde i...",
-   "terms": "",
-   "kind": "HR generalist",
-   "match": 90,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-r14148783",
-   "title": "Løn- og personalekonsulent til Rødovre Kommune",
-   "company": "Rødovre Kommune",
-   "place": "Rødovre",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/r14148783",
-   "posted": "2026-12-11",
-   "deadline": "",
-   "text": "Vil du være en del af et stærkt fagligt miljø, hvor du får ansvar for dit eget område og samtidig arbejder tæt sammen med engagerede kolleger?",
-   "terms": "",
-   "kind": "HR generalist",
-   "match": 90,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1722117",
-   "title": "HR Advisor",
-   "company": "Welltec A/S",
-   "place": "Allerød",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1722117",
-   "posted": "2026-12-04",
-   "deadline": "",
-   "text": "You will join an HR team where we, over the past years have successfuly transformed Welltec HR into a more modern and strategic HR department.",
-   "terms": "",
-   "kind": "HR generalist",
-   "match": 90,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Platsbanken-31867198",
    "title": "HR-administratör vid Förvaltningsrätten i Malmö",
    "company": "Sveriges Domstolar",
@@ -581,22 +361,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-r14168300",
-   "title": "HR-medarbejder til rekrutteringsprojekt",
-   "company": "Moment",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/r14168300",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "text": "Har du erfaring med HR-administration i staten, og er du hjemmevant i Statens HR?",
-   "terms": "",
-   "kind": "HR administration",
-   "match": 86,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Platsbanken-31830911",
    "title": "HR-administratör med inriktning support",
    "company": "Malmö kommun",
@@ -611,54 +375,6 @@
    "match": 86,
    "notes": [],
    "source": "Platsbanken"
-  },
-  {
-   "id": "Jobindex-h1723670",
-   "title": "Grønlandske Børn søger kollega til nyoprettet stilling som økonomi- og HR-medarbejder",
-   "company": "Grønlandske Børn",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1723670",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "text": "Har du bred erfaring med lønadministration, bogføring, HR mv., gode IT-kompetencer og mod på udvikling?",
-   "terms": "",
-   "kind": "HR administration",
-   "match": 86,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1723537",
-   "title": "HR Operations Specialist",
-   "company": "Weibel Scientific A/S",
-   "place": "Allerød",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1723537",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "text": "Vil du være med til at sikre og drive velfungerende HR-processer og en professionel HR-drift? Som vores nye HR Operations Specialist får du en central rolle i at sikre en effektiv og professionel HR-drift.",
-   "terms": "",
-   "kind": "HR administration",
-   "match": 86,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1714923",
-   "title": "HR Administrator",
-   "company": "Hamamatsu Photonics",
-   "place": "Birkerød",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1714923",
-   "posted": "2026-12-07",
-   "deadline": "",
-   "text": "This role is ideal for an HR professional who has worked with Workday before to ensure HR Processes run smoothly. What you will do Manage daily administration of HR processes and Workday activities.",
-   "terms": "",
-   "kind": "HR administration",
-   "match": 86,
-   "notes": [],
-   "source": "Jobindex"
   },
   {
    "id": "Platsbanken-31855932",
@@ -678,110 +394,6 @@
     "Management team"
    ],
    "source": "Platsbanken"
-  },
-  {
-   "id": "Jobindex-h1728960",
-   "title": "Personalejurist",
-   "company": "Politi",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728960",
-   "posted": "2026-12-23",
-   "deadline": "",
-   "text": "og mulighed for hjemmearbejde Personalejura søger en jurist til behandling af individuelle arbejdsretlige sager.",
-   "terms": "",
-   "kind": "Labour law",
-   "match": 80,
-   "notes": [
-    "Labour law"
-   ],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1726897",
-   "title": "Erfaren personalejurist til HR i PET",
-   "company": "Politiets Efterretningstjeneste",
-   "place": "Søborg",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1726897",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "text": "Har du solid viden om personalejura, ansættelsesret og arbejdsret, og kan du sætte din juridiske faglighed praktisk i spil i en organisation, der er i løbende udvikling?",
-   "terms": "",
-   "kind": "Labour law",
-   "match": 80,
-   "notes": [
-    "Labour law"
-   ],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1727565",
-   "title": "Learning & Development Specialist III",
-   "company": "JBT Marel",
-   "place": "Kastrup",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1727565",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "text": "Roskilde, Støvring og mulighed for hjemmearbejde As our L&D Specialist, you will play a key role in developing and implementing global learning curricula, driving our global L&D strategy and governance, and…",
-   "terms": "",
-   "kind": "Learning and development",
-   "match": 78,
-   "notes": [
-    "International"
-   ],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1723862",
-   "title": "Personalejurist til HR i Digitaliseringsstyrelsen",
-   "company": "Digitaliseringsstyrelsen",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1723862",
-   "posted": "2026-12-10",
-   "deadline": "",
-   "text": "Ønsker du at få en bred palet af personalejuridiske opgaver og yde rådgivning til en stor ledelsesgruppe?",
-   "terms": "",
-   "kind": "Labour law",
-   "match": 78,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1728781",
-   "title": "Sektionschef for Organisationsudvikling og Uddannelse i Den Fælles Sterilcentral i Region Østdanmark",
-   "company": "Region Hovedstaden",
-   "place": "Herlev",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728781",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "text": "og København Ø Vil du være med til at forme en organisation i bevægelse og bidrage til, at Den Fælles Sterilcentral lykkes med de forandringer, vi står midt i?",
-   "terms": "",
-   "kind": "Learning and development",
-   "match": 77,
-   "notes": [
-    "Change work"
-   ],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1728827",
-   "title": "Chef for Organisationsudvikling, ledelse og HR",
-   "company": "Genitor ApS",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728827",
-   "posted": "2026-12-23",
-   "deadline": "",
-   "text": "Vil du give en voksende organisation det organisatoriske fundament, der skal bære den frem mod 2030?",
-   "terms": "",
-   "kind": "Learning and development",
-   "match": 76,
-   "notes": [],
-   "source": "Jobindex"
   },
   {
    "id": "Platsbanken-31840017",
@@ -823,24 +435,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1723017",
-   "title": "Nordic Payroll Specialist",
-   "company": "MatchMaker",
-   "place": "Birkerød",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1723017",
-   "posted": "2026-12-08",
-   "deadline": "",
-   "text": "Vi leder efter en erfaren og fagligt stærk payroll specialist, som både har lyst til at arbejde hands-on med payroll og tage ansvar for kvaliteten og udviklingen af vores payroll-processer.",
-   "terms": "",
-   "kind": "Payroll",
-   "match": 71,
-   "notes": [
-    "Nordic role"
-   ],
-   "source": "Jobindex"
-  },
-  {
    "id": "Platsbanken-31811621",
    "title": "Payroll Specialist",
    "company": "GPI Flexibles AB",
@@ -857,168 +451,6 @@
     "International"
    ],
    "source": "Platsbanken"
-  },
-  {
-   "id": "Jobindex-h1727048",
-   "title": "Talent Acquisition Coordinator",
-   "company": "If Skadeforsikring",
-   "place": "Ballerup",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1727048",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "text": "and hybrid As a Student Assistant in Talent Acquisition, you'll get the opportunity to learn, grow, and make a real impact in one of the Nordic region’s leading insurance companies.",
-   "terms": "",
-   "kind": "Recruitment",
-   "match": 69,
-   "notes": [
-    "Nordic role"
-   ],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1717287",
-   "title": "Payroll & Data Specialist",
-   "company": "Copenhagen Malmö Port",
-   "place": "Nordhavn",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1717287",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "text": "Vil du kombinere din payroll-ekspertise med data, systemer og automatisering – og være med til at udvikle fremtidens HR-drift?",
-   "terms": "",
-   "kind": "Payroll",
-   "match": 68,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1718567",
-   "title": "Payroll & Reimbursement Teamleader",
-   "company": "Profil Optik",
-   "place": "Taastrup",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1718567",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "text": "Brænder du for ledelse, og vil du stå i spidsen for vores løn- og refusionsområde, hvor høj kvalitet, struktur og rettidighed er i fokus?",
-   "terms": "",
-   "kind": "Payroll",
-   "match": 68,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1728106",
-   "title": "Compliance- og lønkonsulent i Søborg",
-   "company": "MT Højgaard Danmark A/S",
-   "place": "Søborg",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728106",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "text": "Vil du automatisere manuelle arbejdsgange og hjælpe med at få lønkørslerne sikkert i mål? Cirka halvdelen af din tid går med automatisering, systemopsætning og udvikling af lønprocesser, og den anden halvdel…",
-   "terms": "",
-   "kind": "Payroll",
-   "match": 68,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1727114",
-   "title": "Erfaren lønkonsulent med interesse for systemer og procesoptimering",
-   "company": "Røde Kors",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1727114",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "text": "Vil du være med til at sikre korrekt løn til mere end 900 medarbejdere og bidrage til udvikling og optimering af vores lønprocesser?",
-   "terms": "",
-   "kind": "Payroll",
-   "match": 68,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1726591",
-   "title": "Er du vores nye lønkonsulent?",
-   "company": "Landsorganisationen Danske Daginstitutioner",
-   "place": "Vanløse",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1726591",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "text": "og mulighed for hjemmearbejde Har du styr på løn- og personaleadministration, og trives du med ansvar og tæt kontakt til kunder?",
-   "terms": "",
-   "kind": "Payroll",
-   "match": 68,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1726045",
-   "title": "Senior lønkonsulent – bliv interimkonsulent i PwC",
-   "company": "PwC",
-   "place": "Hellerup",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1726045",
-   "posted": "2026-12-17",
-   "deadline": "",
-   "text": "Aarhus C eller Ringsted Vil du bruge din erfaring med løndrift hos forskellige kunder – og samtidig udvikle dig inden for procesoptimering og interne kontroller?",
-   "terms": "",
-   "kind": "Payroll",
-   "match": 68,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1725485",
-   "title": "Knæk lønkoderne sammen os - bliv lønkonsulent i Hørsholm Kommune",
-   "company": "Hørsholm Kommune",
-   "place": "Hørsholm",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1725485",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "text": "og mulighed for hjemmearbejde Har du styr på hver en krone og er du ledernes go-to, når lønindtastningen, barselsordningen eller ferieregnskabet driller?",
-   "terms": "",
-   "kind": "Payroll",
-   "match": 68,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1725062",
-   "title": "Payroll Specialist med flair for processer og datakvalitet hos ISS Danmark",
-   "company": "ISS Facility Services A/S",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1725062",
-   "posted": "2026-12-15",
-   "deadline": "",
-   "text": "Har du solid erfaring med lønadministration og motiveres du af at sikre korrekte løndata og velfungerende kontroller?",
-   "terms": "",
-   "kind": "Payroll",
-   "match": 68,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1725059",
-   "title": "Payroll Specialist med kendskab til Quinyx hos ISS Danmark",
-   "company": "ISS Facility Services A/S",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1725059",
-   "posted": "2026-12-15",
-   "deadline": "",
-   "text": "Vil du være et vigtigt kontaktpunkt for vores drift og sikre, at ledere og medarbejdere får den rette vejledning i Quinyx og andre systemer?",
-   "terms": "",
-   "kind": "Payroll",
-   "match": 68,
-   "notes": [],
-   "source": "Jobindex"
   },
   {
    "id": "Platsbanken-31803117",
@@ -1055,24 +487,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1725827",
-   "title": "HR-afdelingen søger dygtig rekrutteringsspecialist",
-   "company": "Politi",
-   "place": "Albertslund",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1725827",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "text": "og mulighed for hjemmearbejde Vil du være med til at sikre stærke faglige kompetencer og en tryg og sammenhængende opstart for vores nye civile kollegaer?",
-   "terms": "",
-   "kind": "Recruitment",
-   "match": 67,
-   "notes": [
-    "Onboarding"
-   ],
-   "source": "Jobindex"
-  },
-  {
    "id": "Platsbanken-31897846",
    "title": "HR -partner till Juridiska fakultetens kansli",
    "company": "Lunds Universitet",
@@ -1106,38 +520,6 @@
    "match": 66,
    "notes": [],
    "source": "Platsbanken"
-  },
-  {
-   "id": "Jobindex-h1728564",
-   "title": "Rekrutteringskonsulenter",
-   "company": "Politi",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728564",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "text": "Brænder du for rekruttering, og motiveres du af at finde de rette kandidater til de rette opgaver? Københavns Politi søger engagerede og nysgerrige rekrutteringskonsulenter til vores HR-afdeling.",
-   "terms": "",
-   "kind": "Recruitment",
-   "match": 66,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1727944",
-   "title": "Serbian-Speaking Recruitment Employee",
-   "company": "Viktech P/S",
-   "place": "Rødovre",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1727944",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "text": "We are looking for an independent, outgoing, positive and committed person to recruit skilled Serbian tradespeople.",
-   "terms": "",
-   "kind": "Recruitment",
-   "match": 66,
-   "notes": [],
-   "source": "Jobindex"
   },
   {
    "id": "Platsbanken-31873784",
@@ -1258,24 +640,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1727394",
-   "title": "Ledelseskonsulent til HR, office management og ledelsesunderstøttelse - barselsvikariat",
-   "company": "Børnehjælpsdagen",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1727394",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "text": "Har du lyst til sammen med Børnehjælpsdagens direktør og ledergruppe at skabe de bedste rammer for at dine kolleger lykkes?",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 63,
-   "notes": [
-    "Management team"
-   ],
-   "source": "Jobindex"
-  },
-  {
    "id": "Platsbanken-31840970",
    "title": "HR-strateg bemanningsplanering för krigsorganisation",
    "company": "Lunds kommun",
@@ -1310,70 +674,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1728271",
-   "title": "HR-driftskonsulenter til Koncern HR",
-   "company": "Ministeriet For Samfundssikkerhed og Beredskab",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728271",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "text": "Har du erfaring med statslig HR-administration, løn og ansættelsesvilkår? I Koncern HR søger vi flere dygtige HR-driftskonsulenter, der vil være med til at sikre en professionel og velfungerende understøttelse…",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 62,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1728215",
-   "title": "HR Legal Partner",
-   "company": "TDC Brands",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728215",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "text": "Hos TDC Brands søger vi en erfaren HR Legal Partner, der trives med en bred juridisk rolle, tæt samarbejde med ledere og kolleger og muligheden for at følge sagerne hele vejen fra juridisk vurdering til…",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 62,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1727489",
-   "title": "HR- og administrationskonsulent til Danmarks Naturfredningsforening",
-   "company": "Danmarks Naturfredningsforening",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1727489",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "text": "og mulighed for hjemmearbejde Vi søger en HR- og administrationskonsulent, der bliver den centrale person i vores HR-arbejde og får ansvar for den daglige personaleadministration.",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 62,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
-   "id": "Jobindex-h1727533",
-   "title": "HR-udviklingskonsulent med stærke analytiske kompetencer og en skarp pen",
-   "company": "Danmarks Meteorologiske Institut",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1727533",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "text": "Brænder du for HR- og organisationsudvikling og kan bidrage med stærke analytiske kompetencer og en skarp pen?",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 62,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Platsbanken-31871457",
    "title": "HR-strateg med fokus på aktiva åtgärder",
    "company": "Lunds kommun",
@@ -1388,22 +688,6 @@
    "match": 62,
    "notes": [],
    "source": "Platsbanken"
-  },
-  {
-   "id": "Jobindex-h1724409",
-   "title": "Strategisk generalist med en skarp pen til HR-kontor",
-   "company": "Udviklings- og Forenklingsstyrelsen",
-   "place": "Frederiksberg",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1724409",
-   "posted": "2026-12-11",
-   "deadline": "",
-   "text": "Vil du være med, når vi i HR sikrer rammerne om en velfungerende organisation, direktionsbetjening, lederunderstøttelse og høj trivsel?",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 62,
-   "notes": [],
-   "source": "Jobindex"
   }
  ]
 }
