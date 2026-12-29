@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T03:13+00:00",
+ "updated": "2026-12-29T13:06+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-29T03:13+00:00",
-   "count": 37
+   "updated": "2026-12-29T13:06+00:00",
+   "count": 38
   },
   "Jobindex": {
-   "updated": "2026-12-29T03:13+00:00",
-   "count": 32
+   "updated": "2026-12-29T13:06+00:00",
+   "count": 34
   }
  },
  "jobs": [
@@ -415,6 +415,24 @@
    "source": "Platsbanken"
   },
   {
+   "id": "Platsbanken-31908084",
+   "title": "HR-specialist – rehabilitering och hälsa",
+   "company": "Lunds Universitet",
+   "place": "Lund",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31908084",
+   "posted": "2026-12-29",
+   "deadline": "2027-01-12",
+   "text": "Lunds universitet grundades 1666 och rankas återkommande som ett av världens främsta lärosäten. Här finns omkring 46 000 studenter och 8 500 medarbetare i Lund, Helsingborg och Malmö.",
+   "terms": "Full time, Permanent",
+   "kind": "HR generalist",
+   "match": 91,
+   "notes": [
+    "Change work"
+   ],
+   "source": "Platsbanken"
+  },
+  {
    "id": "Platsbanken-31896058",
    "title": "HR-specialist",
    "company": "Burlövs kommun",
@@ -631,6 +649,24 @@
    "match": 80,
    "notes": [
     "Labour law"
+   ],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1729414",
+   "title": "Employer Branding Lead, Talent Attraction & Acquisition Denmark",
+   "company": "EY",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1729414",
+   "posted": "2026-12-29",
+   "deadline": "",
+   "text": "As Employer Branding Lead in our Danish Talent team, you will plan and coordinate EY's internal and external employer branding events and work closely with the business to make them count.",
+   "terms": "",
+   "kind": "Engagement and culture",
+   "match": 77,
+   "notes": [
+    "Danish useful"
    ],
    "source": "Jobindex"
   },
@@ -1127,6 +1163,22 @@
     "Change work"
    ],
    "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1729456",
+   "title": "Seniorkonsulenter med solid HR baggrund til Konsulenthuset ballisager",
+   "company": "Konsulenthuset ballisager A/S",
+   "place": "Ballerup",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1729456",
+   "posted": "2026-12-29",
+   "deadline": "",
+   "text": "Rutinerede konsulenter med HR baggrund, erfaring med 1:1 rådgivning og forretningsorienteret mindset søges til Konsulenthuset ballisager.",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
+   "source": "Jobindex"
   },
   {
    "id": "Platsbanken-31888652",
