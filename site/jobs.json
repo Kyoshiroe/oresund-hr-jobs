@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T12:18+00:00",
+ "updated": "2026-12-30T23:37+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-30T12:18+00:00",
-   "count": 39
+   "updated": "2026-12-30T23:37+00:00",
+   "count": 40
   },
   "Jobindex": {
-   "updated": "2026-12-30T12:18+00:00",
+   "updated": "2026-12-30T23:37+00:00",
    "count": 37
   }
  },
@@ -1042,6 +1042,22 @@
     "Onboarding"
    ],
    "source": "Jobindex"
+  },
+  {
+   "id": "Platsbanken-31912308",
+   "title": "Rekryterare med ansvar för sociala medier",
+   "company": "Svenska Trygghetslösningar AB",
+   "place": "Malmö",
+   "area": "Malmö area",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31912308",
+   "posted": "2026-12-30",
+   "deadline": "2027-01-14",
+   "text": "Rekryterare och Social Media ansvarig – Svenska Trygghetslösningar Är du social, kreativ och driven? Älskar du att träffa nya människor och skapa innehåll som sticker ut? Då kanske du är vår nästa kollega!",
+   "terms": "Full time, Permanent",
+   "kind": "Recruitment",
+   "match": 66,
+   "notes": [],
+   "source": "Platsbanken"
   },
   {
    "id": "Platsbanken-31897846",
