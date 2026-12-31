@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T23:37+00:00",
+ "updated": "2026-12-31T01:20+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-30T23:37+00:00",
+   "updated": "2026-12-31T01:20+00:00",
    "count": 40
   },
   "Jobindex": {
-   "updated": "2026-12-30T23:37+00:00",
+   "updated": "2026-12-31T01:20+00:00",
    "count": 37
   }
  },
@@ -1281,22 +1281,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1728215",
-   "title": "HR Legal Partner",
-   "company": "TDC Brands",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728215",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "text": "Hos TDC Brands søger vi en erfaren HR Legal Partner, der trives med en bred juridisk rolle, tæt samarbejde med ledere og kolleger og muligheden for at følge sagerne hele vejen fra juridisk vurdering til…",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 62,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Jobindex-h1728271",
    "title": "HR-driftskonsulenter til Koncern HR",
    "company": "Ministeriet For Samfundssikkerhed og Beredskab",
@@ -1306,6 +1290,22 @@
    "posted": "2026-12-22",
    "deadline": "",
    "text": "Har du erfaring med statslig HR-administration, løn og ansættelsesvilkår? I Koncern HR søger vi flere dygtige HR-driftskonsulenter, der vil være med til at sikre en professionel og velfungerende understøttelse…",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1728215",
+   "title": "HR Legal Partner",
+   "company": "TDC Brands",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728215",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "text": "Hos TDC Brands søger vi en erfaren HR Legal Partner, der trives med en bred juridisk rolle, tæt samarbejde med ledere og kolleger og muligheden for at følge sagerne hele vejen fra juridisk vurdering til…",
    "terms": "",
    "kind": "Other HR",
    "match": 62,
