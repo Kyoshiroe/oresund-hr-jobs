@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T09:52+00:00",
+ "updated": "2026-12-31T18:13+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-31T09:52+00:00",
-   "count": 40
+   "updated": "2026-12-31T18:13+00:00",
+   "count": 39
   },
   "Jobindex": {
-   "updated": "2026-12-31T09:52+00:00",
+   "updated": "2026-12-31T18:13+00:00",
    "count": 37
   }
  },
@@ -46,25 +46,6 @@
    "notes": [
     "Labour law",
     "Management team"
-   ],
-   "source": "Platsbanken"
-  },
-  {
-   "id": "Platsbanken-31865595",
-   "title": "HR Business Partner",
-   "company": "Hitachi Energy Sweden AB",
-   "place": "Landskrona",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31865595",
-   "posted": "2026-12-17",
-   "deadline": "2027-06-14",
-   "text": "The Opportunity Hitachi Energy’s Cooling Systems factory in Landskrona is a key part of our business, specializing in the development and manufacturing of advanced cooling solutions for customers worldwide.",
-   "terms": "Full time, Permanent",
-   "kind": "HR partner",
-   "match": 99,
-   "notes": [
-    "International",
-    "Labour law"
    ],
    "source": "Platsbanken"
   },
@@ -1281,22 +1262,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1728215",
-   "title": "HR Legal Partner",
-   "company": "TDC Brands",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728215",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "text": "Hos TDC Brands søger vi en erfaren HR Legal Partner, der trives med en bred juridisk rolle, tæt samarbejde med ledere og kolleger og muligheden for at følge sagerne hele vejen fra juridisk vurdering til…",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 62,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Jobindex-h1728271",
    "title": "HR-driftskonsulenter til Koncern HR",
    "company": "Ministeriet For Samfundssikkerhed og Beredskab",
@@ -1306,6 +1271,22 @@
    "posted": "2026-12-22",
    "deadline": "",
    "text": "Har du erfaring med statslig HR-administration, løn og ansættelsesvilkår? I Koncern HR søger vi flere dygtige HR-driftskonsulenter, der vil være med til at sikre en professionel og velfungerende understøttelse…",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1728215",
+   "title": "HR Legal Partner",
+   "company": "TDC Brands",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728215",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "text": "Hos TDC Brands søger vi en erfaren HR Legal Partner, der trives med en bred juridisk rolle, tæt samarbejde med ledere og kolleger og muligheden for at følge sagerne hele vejen fra juridisk vurdering til…",
    "terms": "",
    "kind": "Other HR",
    "match": 62,
