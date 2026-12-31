@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31T18:13+00:00",
+ "updated": "2026-12-31T23:54+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2026-12-31T18:13+00:00",
-   "count": 39
+   "updated": "2026-12-31T23:54+00:00",
+   "count": 37
   },
   "Jobindex": {
-   "updated": "2026-12-31T18:13+00:00",
-   "count": 37
+   "updated": "2026-12-31T23:54+00:00",
+   "count": 38
   }
  },
  "jobs": [
@@ -86,25 +86,6 @@
     "International",
     "Labour law",
     "Change work"
-   ],
-   "source": "Platsbanken"
-  },
-  {
-   "id": "Platsbanken-31677811",
-   "title": "HR Business Partner",
-   "company": "ASSA ABLOY AB",
-   "place": "Landskrona",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31677811",
-   "posted": "2026-11-03",
-   "deadline": "2026-12-31",
-   "text": "Would you like to make a real impact in an international business environment? We're looking for an HR Business Partner to join our team in Landskrona.",
-   "terms": "Full time, Permanent",
-   "kind": "HR partner",
-   "match": 99,
-   "notes": [
-    "International",
-    "Labour law"
    ],
    "source": "Platsbanken"
   },
@@ -1144,22 +1125,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Platsbanken-31798602",
-   "title": "Rekryterare",
-   "company": "Snabb Jobb Sverige AB",
-   "place": "Malmö",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31798602",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-31",
-   "text": "Vi söker en engagerad rekryterare/jobbmatchare – är det dig vi letar efter? Är du en kommunikativ och driven person som tycker om att arbeta med människor och skapa möjligheter?",
-   "terms": "Part time, 6 to 12 months",
-   "kind": "Recruitment",
-   "match": 66,
-   "notes": [],
-   "source": "Platsbanken"
-  },
-  {
    "id": "Platsbanken-31786860",
    "title": "Rekryterings- och varumärkesansvarig till Reunify Group",
    "company": "Tillmobil i Norden AB",
@@ -1174,6 +1139,24 @@
    "match": 66,
    "notes": [],
    "source": "Platsbanken"
+  },
+  {
+   "id": "Jobindex-h1722331",
+   "title": "Director - Human Resources",
+   "company": "Hamamatsu Photonics",
+   "place": "Birkerød",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1722331",
+   "posted": "2027-01-01",
+   "deadline": "",
+   "text": "In this role, you will build the Function to full capability for our international company of circa 750 employees.",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 64,
+   "notes": [
+    "International"
+   ],
+   "source": "Jobindex"
   },
   {
    "id": "Platsbanken-31883578",
@@ -1262,22 +1245,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Jobindex-h1728271",
-   "title": "HR-driftskonsulenter til Koncern HR",
-   "company": "Ministeriet For Samfundssikkerhed og Beredskab",
-   "place": "Copenhagen",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728271",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "text": "Har du erfaring med statslig HR-administration, løn og ansættelsesvilkår? I Koncern HR søger vi flere dygtige HR-driftskonsulenter, der vil være med til at sikre en professionel og velfungerende understøttelse…",
-   "terms": "",
-   "kind": "Other HR",
-   "match": 62,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Jobindex-h1728215",
    "title": "HR Legal Partner",
    "company": "TDC Brands",
@@ -1287,6 +1254,22 @@
    "posted": "2026-12-22",
    "deadline": "",
    "text": "Hos TDC Brands søger vi en erfaren HR Legal Partner, der trives med en bred juridisk rolle, tæt samarbejde med ledere og kolleger og muligheden for at følge sagerne hele vejen fra juridisk vurdering til…",
+   "terms": "",
+   "kind": "Other HR",
+   "match": 62,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1728271",
+   "title": "HR-driftskonsulenter til Koncern HR",
+   "company": "Ministeriet For Samfundssikkerhed og Beredskab",
+   "place": "Copenhagen",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728271",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "text": "Har du erfaring med statslig HR-administration, løn og ansættelsesvilkår? I Koncern HR søger vi flere dygtige HR-driftskonsulenter, der vil være med til at sikre en professionel og velfungerende understøttelse…",
    "terms": "",
    "kind": "Other HR",
    "match": 62,
