@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T07:39+00:00",
+ "updated": "2027-01-01T16:55+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2027-01-01T07:39+00:00",
+   "updated": "2027-01-01T16:55+00:00",
    "count": 37
   },
   "Jobindex": {
-   "updated": "2027-01-01T07:39+00:00",
+   "updated": "2027-01-01T16:55+00:00",
    "count": 38
   }
  },
@@ -826,22 +826,6 @@
    "source": "Jobindex"
   },
   {
-   "id": "Jobindex-h1718567",
-   "title": "Payroll & Reimbursement Teamleader",
-   "company": "Profil Optik",
-   "place": "Taastrup",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1718567",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "text": "Brænder du for ledelse, og vil du stå i spidsen for vores løn- og refusionsområde, hvor høj kvalitet, struktur og rettidighed er i fokus?",
-   "terms": "",
-   "kind": "Payroll",
-   "match": 68,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Jobindex-h1728106",
    "title": "Compliance- og lønkonsulent i Søborg",
    "company": "MT Højgaard Danmark A/S",
@@ -851,6 +835,22 @@
    "posted": "2026-12-21",
    "deadline": "",
    "text": "Vil du automatisere manuelle arbejdsgange og hjælpe med at få lønkørslerne sikkert i mål? Cirka halvdelen af din tid går med automatisering, systemopsætning og udvikling af lønprocesser, og den anden halvdel…",
+   "terms": "",
+   "kind": "Payroll",
+   "match": 68,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1718567",
+   "title": "Payroll & Reimbursement Teamleader",
+   "company": "Profil Optik",
+   "place": "Taastrup",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1718567",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "Brænder du for ledelse, og vil du stå i spidsen for vores løn- og refusionsområde, hvor høj kvalitet, struktur og rettidighed er i fokus?",
    "terms": "",
    "kind": "Payroll",
    "match": 68,
