@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T16:55+00:00",
+ "updated": "2027-01-02T00:12+00:00",
  "sources": {
   "Platsbanken": {
-   "updated": "2027-01-01T16:55+00:00",
-   "count": 37
+   "updated": "2027-01-02T00:12+00:00",
+   "count": 35
   },
   "Jobindex": {
-   "updated": "2027-01-01T16:55+00:00",
+   "updated": "2027-01-02T00:12+00:00",
    "count": 38
   }
  },
@@ -760,24 +760,6 @@
    "source": "Platsbanken"
   },
   {
-   "id": "Platsbanken-31811621",
-   "title": "Payroll Specialist",
-   "company": "GPI Flexibles AB",
-   "place": "Lund",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31811621",
-   "posted": "2026-12-03",
-   "deadline": "2027-01-01",
-   "text": "Vill du vara med och utveckla vår lönefunktion i en dynamisk och flexibel organisation? Vårt fantastiska team består av tre medarbetare som är en del av HR Service avdelningen.",
-   "terms": "Full time, Permanent",
-   "kind": "Payroll",
-   "match": 70,
-   "notes": [
-    "International"
-   ],
-   "source": "Platsbanken"
-  },
-  {
    "id": "Jobindex-h1713510",
    "title": "Rewards Specialist",
    "company": "Hamamatsu Photonics",
@@ -826,22 +808,6 @@
    "source": "Jobindex"
   },
   {
-   "id": "Jobindex-h1728106",
-   "title": "Compliance- og lønkonsulent i Søborg",
-   "company": "MT Højgaard Danmark A/S",
-   "place": "Søborg",
-   "area": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1728106",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "text": "Vil du automatisere manuelle arbejdsgange og hjælpe med at få lønkørslerne sikkert i mål? Cirka halvdelen af din tid går med automatisering, systemopsætning og udvikling af lønprocesser, og den anden halvdel…",
-   "terms": "",
-   "kind": "Payroll",
-   "match": 68,
-   "notes": [],
-   "source": "Jobindex"
-  },
-  {
    "id": "Jobindex-h1718567",
    "title": "Payroll & Reimbursement Teamleader",
    "company": "Profil Optik",
@@ -851,6 +817,22 @@
    "posted": "2026-12-21",
    "deadline": "",
    "text": "Brænder du for ledelse, og vil du stå i spidsen for vores løn- og refusionsområde, hvor høj kvalitet, struktur og rettidighed er i fokus?",
+   "terms": "",
+   "kind": "Payroll",
+   "match": 68,
+   "notes": [],
+   "source": "Jobindex"
+  },
+  {
+   "id": "Jobindex-h1728106",
+   "title": "Compliance- og lønkonsulent i Søborg",
+   "company": "MT Højgaard Danmark A/S",
+   "place": "Søborg",
+   "area": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1728106",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "text": "Vil du automatisere manuelle arbejdsgange og hjælpe med at få lønkørslerne sikkert i mål? Cirka halvdelen af din tid går med automatisering, systemopsætning og udvikling af lønprocesser, og den anden halvdel…",
    "terms": "",
    "kind": "Payroll",
    "match": 68,
@@ -1193,24 +1175,6 @@
     "Management team"
    ],
    "source": "Jobindex"
-  },
-  {
-   "id": "Platsbanken-31840970",
-   "title": "HR-strateg bemanningsplanering för krigsorganisation",
-   "company": "Lunds kommun",
-   "place": "Lund",
-   "area": "Malmö area",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31840970",
-   "posted": "2026-12-11",
-   "deadline": "2027-01-01",
-   "text": "Är du nyfiken på ett strategiskt HR-uppdrag och vill vara med och utveckla hur vi arbetar med bemanningsplanering för vår krigsorganisation?",
-   "terms": "Full time, 6 months or longer",
-   "kind": "Other HR",
-   "match": 63,
-   "notes": [
-    "Change work"
-   ],
-   "source": "Platsbanken"
   },
   {
    "id": "Jobindex-h1729456",
